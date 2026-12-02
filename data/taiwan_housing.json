@@ -2,939 +2,889 @@
   {
     "city": "南投縣",
     "district": "南投市",
-    "median_total_price": 11580000,
-    "median_price_per_ping": 271679,
-    "average_monthly_rent": 16977,
+    "median_total_price": 11225000,
+    "median_price_per_ping": 268025,
+    "average_monthly_rent": 9500,
     "annual_disposable_income": 916281,
     "income_year": "2025",
-    "price_income_ratio": 12.64
+    "price_income_ratio": 12.25
   },
   {
     "city": "南投縣",
     "district": "名間鄉",
-    "median_total_price": 7000000,
-    "median_price_per_ping": 146646,
+    "median_total_price": 5500000,
+    "median_price_per_ping": 318364,
     "average_monthly_rent": null,
     "annual_disposable_income": 916281,
     "income_year": "2025",
-    "price_income_ratio": 7.64
-  },
-  {
-    "city": "南投縣",
-    "district": "國姓鄉",
-    "median_total_price": 9540000,
-    "median_price_per_ping": 251777,
-    "average_monthly_rent": null,
-    "annual_disposable_income": 916281,
-    "income_year": "2025",
-    "price_income_ratio": 10.41
+    "price_income_ratio": 6.0
   },
   {
     "city": "南投縣",
     "district": "埔里鎮",
-    "median_total_price": 10190000,
-    "median_price_per_ping": 247858,
-    "average_monthly_rent": 13000,
+    "median_total_price": 10540000,
+    "median_price_per_ping": 251174,
+    "average_monthly_rent": 14500,
     "annual_disposable_income": 916281,
     "income_year": "2025",
-    "price_income_ratio": 11.12
-  },
-  {
-    "city": "南投縣",
-    "district": "水里鄉",
-    "median_total_price": 12000000,
-    "median_price_per_ping": 325451,
-    "average_monthly_rent": null,
-    "annual_disposable_income": 916281,
-    "income_year": "2025",
-    "price_income_ratio": 13.1
+    "price_income_ratio": 11.5
   },
   {
     "city": "南投縣",
     "district": "竹山鎮",
-    "median_total_price": 4175000,
-    "median_price_per_ping": 153831,
-    "average_monthly_rent": null,
+    "median_total_price": 9500000,
+    "median_price_per_ping": 163711,
+    "average_monthly_rent": 9750,
     "annual_disposable_income": 916281,
     "income_year": "2025",
-    "price_income_ratio": 4.56
+    "price_income_ratio": 10.37
   },
   {
     "city": "南投縣",
     "district": "草屯鎮",
-    "median_total_price": 7000000,
-    "median_price_per_ping": 161336,
+    "median_total_price": 11430000,
+    "median_price_per_ping": 229648,
     "average_monthly_rent": null,
     "annual_disposable_income": 916281,
     "income_year": "2025",
-    "price_income_ratio": 7.64
-  },
-  {
-    "city": "南投縣",
-    "district": "集集鎮",
-    "median_total_price": 14000000,
-    "median_price_per_ping": 243557,
-    "average_monthly_rent": null,
-    "annual_disposable_income": 916281,
-    "income_year": "2025",
-    "price_income_ratio": 15.28
+    "price_income_ratio": 12.47
   },
   {
     "city": "南投縣",
     "district": "魚池鄉",
-    "median_total_price": 8750000,
-    "median_price_per_ping": 236668,
-    "average_monthly_rent": null,
+    "median_total_price": 33800000,
+    "median_price_per_ping": 247954,
+    "average_monthly_rent": 10000,
     "annual_disposable_income": 916281,
     "income_year": "2025",
-    "price_income_ratio": 9.55
-  },
-  {
-    "city": "南投縣",
-    "district": "鹿谷鄉",
-    "median_total_price": 7125000,
-    "median_price_per_ping": 217628,
-    "average_monthly_rent": null,
-    "annual_disposable_income": 916281,
-    "income_year": "2025",
-    "price_income_ratio": 7.78
+    "price_income_ratio": 36.89
   },
   {
     "city": "台中市",
     "district": "中區",
-    "median_total_price": 10320000,
-    "median_price_per_ping": 345111,
-    "average_monthly_rent": 9171,
+    "median_total_price": 9800000,
+    "median_price_per_ping": 475554,
+    "average_monthly_rent": 9656,
     "annual_disposable_income": 1216050,
     "income_year": "2025",
-    "price_income_ratio": 8.49
+    "price_income_ratio": 8.06
   },
   {
     "city": "台中市",
     "district": "北區",
-    "median_total_price": 12350000,
-    "median_price_per_ping": 440003,
-    "average_monthly_rent": 13097,
+    "median_total_price": 9700000,
+    "median_price_per_ping": 257898,
+    "average_monthly_rent": 15812,
     "annual_disposable_income": 1216050,
     "income_year": "2025",
-    "price_income_ratio": 10.16
+    "price_income_ratio": 7.98
   },
   {
     "city": "台中市",
     "district": "北屯區",
-    "median_total_price": 17780000,
-    "median_price_per_ping": 501144,
-    "average_monthly_rent": 17451,
+    "median_total_price": 17330000,
+    "median_price_per_ping": 471643,
+    "average_monthly_rent": 18865,
     "annual_disposable_income": 1216050,
     "income_year": "2025",
-    "price_income_ratio": 14.62
+    "price_income_ratio": 14.25
   },
   {
     "city": "台中市",
     "district": "南區",
-    "median_total_price": 18450000,
-    "median_price_per_ping": 464651,
-    "average_monthly_rent": 16232,
+    "median_total_price": 14730000,
+    "median_price_per_ping": 360668,
+    "average_monthly_rent": 15951,
     "annual_disposable_income": 1216050,
     "income_year": "2025",
-    "price_income_ratio": 15.17
+    "price_income_ratio": 12.11
   },
   {
     "city": "台中市",
     "district": "南屯區",
-    "median_total_price": 24835000,
-    "median_price_per_ping": 519805,
-    "average_monthly_rent": 17977,
+    "median_total_price": 20500000,
+    "median_price_per_ping": 459650,
+    "average_monthly_rent": 17833,
     "annual_disposable_income": 1216050,
     "income_year": "2025",
-    "price_income_ratio": 20.42
+    "price_income_ratio": 16.86
   },
   {
     "city": "台中市",
     "district": "后里區",
-    "median_total_price": 9080000,
-    "median_price_per_ping": 299673,
-    "average_monthly_rent": 8667,
+    "median_total_price": 9770000,
+    "median_price_per_ping": 325696,
+    "average_monthly_rent": 12500,
     "annual_disposable_income": 1216050,
     "income_year": "2025",
-    "price_income_ratio": 7.47
+    "price_income_ratio": 8.03
   },
   {
     "city": "台中市",
     "district": "外埔區",
-    "median_total_price": 10260000,
-    "median_price_per_ping": 239656,
+    "median_total_price": 6700000,
+    "median_price_per_ping": 152740,
     "average_monthly_rent": null,
     "annual_disposable_income": 1216050,
     "income_year": "2025",
-    "price_income_ratio": 8.44
+    "price_income_ratio": 5.51
   },
   {
     "city": "台中市",
     "district": "大甲區",
-    "median_total_price": 7500000,
-    "median_price_per_ping": 295597,
-    "average_monthly_rent": 14000,
+    "median_total_price": 8255000,
+    "median_price_per_ping": 244506,
+    "average_monthly_rent": 21000,
     "annual_disposable_income": 1216050,
     "income_year": "2025",
-    "price_income_ratio": 6.17
+    "price_income_ratio": 6.79
   },
   {
     "city": "台中市",
     "district": "大肚區",
-    "median_total_price": 12425000,
-    "median_price_per_ping": 376502,
-    "average_monthly_rent": 17403,
+    "median_total_price": 7350000,
+    "median_price_per_ping": 219164,
+    "average_monthly_rent": 13800,
     "annual_disposable_income": 1216050,
     "income_year": "2025",
-    "price_income_ratio": 10.22
+    "price_income_ratio": 6.04
   },
   {
     "city": "台中市",
     "district": "大里區",
-    "median_total_price": 15150000,
-    "median_price_per_ping": 307025,
-    "average_monthly_rent": 17611,
+    "median_total_price": 10030000,
+    "median_price_per_ping": 308542,
+    "average_monthly_rent": 9250,
     "annual_disposable_income": 1216050,
     "income_year": "2025",
-    "price_income_ratio": 12.46
+    "price_income_ratio": 8.25
   },
   {
     "city": "台中市",
     "district": "大雅區",
-    "median_total_price": 13925000,
-    "median_price_per_ping": 468620,
-    "average_monthly_rent": 13474,
+    "median_total_price": 12980000,
+    "median_price_per_ping": 350592,
+    "average_monthly_rent": 21733,
     "annual_disposable_income": 1216050,
     "income_year": "2025",
-    "price_income_ratio": 11.45
+    "price_income_ratio": 10.67
   },
   {
     "city": "台中市",
     "district": "太平區",
-    "median_total_price": 12400000,
-    "median_price_per_ping": 317362,
-    "average_monthly_rent": 18899,
+    "median_total_price": 13515000,
+    "median_price_per_ping": 314769,
+    "average_monthly_rent": 18893,
     "annual_disposable_income": 1216050,
     "income_year": "2025",
-    "price_income_ratio": 10.2
+    "price_income_ratio": 11.11
   },
   {
     "city": "台中市",
     "district": "新社區",
-    "median_total_price": 5580000,
-    "median_price_per_ping": 129177,
-    "average_monthly_rent": null,
+    "median_total_price": 12380000,
+    "median_price_per_ping": 298945,
+    "average_monthly_rent": 14000,
     "annual_disposable_income": 1216050,
     "income_year": "2025",
-    "price_income_ratio": 4.59
+    "price_income_ratio": 10.18
   },
   {
     "city": "台中市",
     "district": "東勢區",
-    "median_total_price": 12460000,
-    "median_price_per_ping": 252972,
-    "average_monthly_rent": 13600,
+    "median_total_price": 11140000,
+    "median_price_per_ping": 254483,
+    "average_monthly_rent": 9500,
     "annual_disposable_income": 1216050,
     "income_year": "2025",
-    "price_income_ratio": 10.25
+    "price_income_ratio": 9.16
   },
   {
     "city": "台中市",
     "district": "東區",
-    "median_total_price": 17690000,
-    "median_price_per_ping": 374188,
-    "average_monthly_rent": 15301,
+    "median_total_price": 18320000,
+    "median_price_per_ping": 460400,
+    "average_monthly_rent": 17471,
     "annual_disposable_income": 1216050,
     "income_year": "2025",
-    "price_income_ratio": 14.55
+    "price_income_ratio": 15.07
   },
   {
     "city": "台中市",
     "district": "梧棲區",
-    "median_total_price": 10840000,
-    "median_price_per_ping": 248721,
-    "average_monthly_rent": 16886,
+    "median_total_price": 9050000,
+    "median_price_per_ping": 250259,
+    "average_monthly_rent": 15728,
     "annual_disposable_income": 1216050,
     "income_year": "2025",
-    "price_income_ratio": 8.91
+    "price_income_ratio": 7.44
   },
   {
     "city": "台中市",
     "district": "沙鹿區",
-    "median_total_price": 11900000,
-    "median_price_per_ping": 300397,
+    "median_total_price": 11750000,
+    "median_price_per_ping": 295765,
     "average_monthly_rent": null,
     "annual_disposable_income": 1216050,
     "income_year": "2025",
-    "price_income_ratio": 9.79
+    "price_income_ratio": 9.66
+  },
+  {
+    "city": "台中市",
+    "district": "清水區",
+    "median_total_price": 8000000,
+    "median_price_per_ping": 210869,
+    "average_monthly_rent": 14623,
+    "annual_disposable_income": 1216050,
+    "income_year": "2025",
+    "price_income_ratio": 6.58
   },
   {
     "city": "台中市",
     "district": "潭子區",
-    "median_total_price": 12675000,
-    "median_price_per_ping": 310217,
-    "average_monthly_rent": 19472,
+    "median_total_price": 11650000,
+    "median_price_per_ping": 327684,
+    "average_monthly_rent": 15088,
     "annual_disposable_income": 1216050,
     "income_year": "2025",
-    "price_income_ratio": 10.42
+    "price_income_ratio": 9.58
   },
   {
     "city": "台中市",
     "district": "烏日區",
-    "median_total_price": 16850000,
-    "median_price_per_ping": 404435,
-    "average_monthly_rent": 18052,
+    "median_total_price": 13300000,
+    "median_price_per_ping": 324122,
+    "average_monthly_rent": 19091,
     "annual_disposable_income": 1216050,
     "income_year": "2025",
-    "price_income_ratio": 13.86
+    "price_income_ratio": 10.94
   },
   {
     "city": "台中市",
     "district": "石岡區",
-    "median_total_price": 3800000,
-    "median_price_per_ping": 102615,
-    "average_monthly_rent": 11000,
+    "median_total_price": 24000000,
+    "median_price_per_ping": 361134,
+    "average_monthly_rent": 18000,
     "annual_disposable_income": 1216050,
     "income_year": "2025",
-    "price_income_ratio": 3.12
+    "price_income_ratio": 19.74
   },
   {
     "city": "台中市",
     "district": "神岡區",
-    "median_total_price": 10300000,
-    "median_price_per_ping": 288400,
-    "average_monthly_rent": 8750,
+    "median_total_price": 852014,
+    "median_price_per_ping": 34860,
+    "average_monthly_rent": 15775,
     "annual_disposable_income": 1216050,
     "income_year": "2025",
-    "price_income_ratio": 8.47
+    "price_income_ratio": 0.7
   },
   {
     "city": "台中市",
     "district": "西區",
-    "median_total_price": 18600000,
-    "median_price_per_ping": 428962,
-    "average_monthly_rent": 11114,
+    "median_total_price": 21500000,
+    "median_price_per_ping": 465448,
+    "average_monthly_rent": 14651,
     "annual_disposable_income": 1216050,
     "income_year": "2025",
-    "price_income_ratio": 15.3
+    "price_income_ratio": 17.68
   },
   {
     "city": "台中市",
     "district": "西屯區",
-    "median_total_price": 21020000,
-    "median_price_per_ping": 604552,
-    "average_monthly_rent": 17262,
+    "median_total_price": 29550000,
+    "median_price_per_ping": 604020,
+    "average_monthly_rent": 18703,
     "annual_disposable_income": 1216050,
     "income_year": "2025",
-    "price_income_ratio": 17.29
+    "price_income_ratio": 24.3
   },
   {
     "city": "台中市",
     "district": "豐原區",
-    "median_total_price": 11400000,
-    "median_price_per_ping": 358902,
-    "average_monthly_rent": 17022,
+    "median_total_price": 10160000,
+    "median_price_per_ping": 316390,
+    "average_monthly_rent": 15546,
     "annual_disposable_income": 1216050,
     "income_year": "2025",
-    "price_income_ratio": 9.37
+    "price_income_ratio": 8.35
   },
   {
     "city": "台中市",
     "district": "霧峰區",
-    "median_total_price": 16880000,
-    "median_price_per_ping": 311752,
-    "average_monthly_rent": 7830,
+    "median_total_price": 10215000,
+    "median_price_per_ping": 284643,
+    "average_monthly_rent": 9000,
     "annual_disposable_income": 1216050,
     "income_year": "2025",
-    "price_income_ratio": 13.88
+    "price_income_ratio": 8.4
   },
   {
     "city": "台中市",
     "district": "龍井區",
-    "median_total_price": 11460000,
-    "median_price_per_ping": 286046,
-    "average_monthly_rent": 8441,
+    "median_total_price": 13750000,
+    "median_price_per_ping": 295319,
+    "average_monthly_rent": 9858,
     "annual_disposable_income": 1216050,
     "income_year": "2025",
-    "price_income_ratio": 9.42
+    "price_income_ratio": 11.31
   },
   {
     "city": "台北市",
     "district": "中山區",
-    "median_total_price": 19550000,
-    "median_price_per_ping": 908397,
-    "average_monthly_rent": 23592,
+    "median_total_price": 35620000,
+    "median_price_per_ping": 1056909,
+    "average_monthly_rent": 31909,
     "annual_disposable_income": 1554620,
     "income_year": "2025",
-    "price_income_ratio": 12.58
+    "price_income_ratio": 22.91
   },
   {
     "city": "台北市",
     "district": "中正區",
-    "median_total_price": 31675000,
-    "median_price_per_ping": 1237350,
-    "average_monthly_rent": 30428,
+    "median_total_price": 29480000,
+    "median_price_per_ping": 1507580,
+    "average_monthly_rent": 37754,
     "annual_disposable_income": 1554620,
     "income_year": "2025",
-    "price_income_ratio": 20.37
+    "price_income_ratio": 18.96
   },
   {
     "city": "台北市",
     "district": "信義區",
-    "median_total_price": 23800000,
-    "median_price_per_ping": 944863,
-    "average_monthly_rent": 35282,
+    "median_total_price": 26080000,
+    "median_price_per_ping": 852731,
+    "average_monthly_rent": 41616,
     "annual_disposable_income": 1554620,
     "income_year": "2025",
-    "price_income_ratio": 15.31
+    "price_income_ratio": 16.78
   },
   {
     "city": "台北市",
     "district": "內湖區",
-    "median_total_price": 25500000,
-    "median_price_per_ping": 807076,
-    "average_monthly_rent": 32034,
+    "median_total_price": 37950000,
+    "median_price_per_ping": 914684,
+    "average_monthly_rent": 25330,
     "annual_disposable_income": 1554620,
     "income_year": "2025",
-    "price_income_ratio": 16.4
+    "price_income_ratio": 24.41
   },
   {
     "city": "台北市",
     "district": "北投區",
-    "median_total_price": 31800000,
-    "median_price_per_ping": 783023,
-    "average_monthly_rent": 23846,
+    "median_total_price": 34130000,
+    "median_price_per_ping": 880866,
+    "average_monthly_rent": 28751,
     "annual_disposable_income": 1554620,
     "income_year": "2025",
-    "price_income_ratio": 20.46
+    "price_income_ratio": 21.95
   },
   {
     "city": "台北市",
     "district": "南港區",
-    "median_total_price": 17200000,
-    "median_price_per_ping": 773431,
-    "average_monthly_rent": 27909,
+    "median_total_price": 39170000,
+    "median_price_per_ping": 1162327,
+    "average_monthly_rent": 18450,
     "annual_disposable_income": 1554620,
     "income_year": "2025",
-    "price_income_ratio": 11.06
+    "price_income_ratio": 25.2
   },
   {
     "city": "台北市",
     "district": "士林區",
-    "median_total_price": 26980000,
-    "median_price_per_ping": 866559,
-    "average_monthly_rent": 21904,
+    "median_total_price": 24500000,
+    "median_price_per_ping": 817405,
+    "average_monthly_rent": 29759,
     "annual_disposable_income": 1554620,
     "income_year": "2025",
-    "price_income_ratio": 17.35
+    "price_income_ratio": 15.76
   },
   {
     "city": "台北市",
     "district": "大同區",
-    "median_total_price": 27740000,
-    "median_price_per_ping": 976886,
-    "average_monthly_rent": 25051,
+    "median_total_price": 30200000,
+    "median_price_per_ping": 678598,
+    "average_monthly_rent": 33000,
     "annual_disposable_income": 1554620,
     "income_year": "2025",
-    "price_income_ratio": 17.84
+    "price_income_ratio": 19.43
   },
   {
     "city": "台北市",
     "district": "大安區",
-    "median_total_price": 35000000,
-    "median_price_per_ping": 1025094,
-    "average_monthly_rent": 36424,
+    "median_total_price": 31940000,
+    "median_price_per_ping": 1215891,
+    "average_monthly_rent": 36002,
     "annual_disposable_income": 1554620,
     "income_year": "2025",
-    "price_income_ratio": 22.51
+    "price_income_ratio": 20.55
   },
   {
     "city": "台北市",
     "district": "文山區",
-    "median_total_price": 24000000,
-    "median_price_per_ping": 902850,
-    "average_monthly_rent": 21908,
+    "median_total_price": 30530000,
+    "median_price_per_ping": 673759,
+    "average_monthly_rent": 25019,
     "annual_disposable_income": 1554620,
     "income_year": "2025",
-    "price_income_ratio": 15.44
+    "price_income_ratio": 19.64
   },
   {
     "city": "台北市",
     "district": "松山區",
-    "median_total_price": 31000000,
-    "median_price_per_ping": 989702,
-    "average_monthly_rent": 26662,
+    "median_total_price": 33600000,
+    "median_price_per_ping": 902083,
+    "average_monthly_rent": 28812,
     "annual_disposable_income": 1554620,
     "income_year": "2025",
-    "price_income_ratio": 19.94
+    "price_income_ratio": 21.61
   },
   {
     "city": "台北市",
     "district": "萬華區",
-    "median_total_price": 15000000,
-    "median_price_per_ping": 558740,
-    "average_monthly_rent": 20947,
+    "median_total_price": 11820000,
+    "median_price_per_ping": 583950,
+    "average_monthly_rent": 21281,
     "annual_disposable_income": 1554620,
     "income_year": "2025",
-    "price_income_ratio": 9.65
+    "price_income_ratio": 7.6
   },
   {
     "city": "台南市",
     "district": "七股區",
-    "median_total_price": 7200000,
-    "median_price_per_ping": 120258,
+    "median_total_price": 10180000,
+    "median_price_per_ping": 235878,
     "average_monthly_rent": null,
     "annual_disposable_income": 1044835,
     "income_year": "2025",
-    "price_income_ratio": 6.89
+    "price_income_ratio": 9.74
   },
   {
     "city": "台南市",
     "district": "下營區",
-    "median_total_price": 9920000,
-    "median_price_per_ping": 220208,
-    "average_monthly_rent": 15000,
+    "median_total_price": 5400000,
+    "median_price_per_ping": 137540,
+    "average_monthly_rent": null,
     "annual_disposable_income": 1044835,
     "income_year": "2025",
-    "price_income_ratio": 9.49
+    "price_income_ratio": 5.17
   },
   {
     "city": "台南市",
     "district": "中西區",
-    "median_total_price": 9700000,
-    "median_price_per_ping": 279593,
-    "average_monthly_rent": 10258,
+    "median_total_price": 7850000,
+    "median_price_per_ping": 240645,
+    "average_monthly_rent": 11941,
     "annual_disposable_income": 1044835,
     "income_year": "2025",
-    "price_income_ratio": 9.28
+    "price_income_ratio": 7.51
   },
   {
     "city": "台南市",
     "district": "仁德區",
-    "median_total_price": 10250000,
-    "median_price_per_ping": 291512,
-    "average_monthly_rent": 16050,
+    "median_total_price": 10650000,
+    "median_price_per_ping": 318354,
+    "average_monthly_rent": 17244,
     "annual_disposable_income": 1044835,
     "income_year": "2025",
-    "price_income_ratio": 9.81
+    "price_income_ratio": 10.19
   },
   {
     "city": "台南市",
     "district": "佳里區",
-    "median_total_price": 7460000,
-    "median_price_per_ping": 224772,
-    "average_monthly_rent": 16433,
+    "median_total_price": 11440000,
+    "median_price_per_ping": 222205,
+    "average_monthly_rent": 14000,
     "annual_disposable_income": 1044835,
     "income_year": "2025",
-    "price_income_ratio": 7.14
+    "price_income_ratio": 10.95
   },
   {
     "city": "台南市",
     "district": "六甲區",
-    "median_total_price": 8640000,
-    "median_price_per_ping": 200030,
-    "average_monthly_rent": 25000,
+    "median_total_price": 6000000,
+    "median_price_per_ping": 110063,
+    "average_monthly_rent": 8500,
     "annual_disposable_income": 1044835,
     "income_year": "2025",
-    "price_income_ratio": 8.27
+    "price_income_ratio": 5.74
   },
   {
     "city": "台南市",
     "district": "北區",
-    "median_total_price": 7150000,
-    "median_price_per_ping": 244069,
-    "average_monthly_rent": 12908,
+    "median_total_price": 10000000,
+    "median_price_per_ping": 286803,
+    "average_monthly_rent": 16421,
     "annual_disposable_income": 1044835,
     "income_year": "2025",
-    "price_income_ratio": 6.84
-  },
-  {
-    "city": "台南市",
-    "district": "南化區",
-    "median_total_price": 2650000,
-    "median_price_per_ping": 54248,
-    "average_monthly_rent": null,
-    "annual_disposable_income": 1044835,
-    "income_year": "2025",
-    "price_income_ratio": 2.54
+    "price_income_ratio": 9.57
   },
   {
     "city": "台南市",
     "district": "南區",
-    "median_total_price": 9000000,
-    "median_price_per_ping": 210661,
-    "average_monthly_rent": 14970,
+    "median_total_price": 8080000,
+    "median_price_per_ping": 179111,
+    "average_monthly_rent": 16740,
     "annual_disposable_income": 1044835,
     "income_year": "2025",
-    "price_income_ratio": 8.61
+    "price_income_ratio": 7.73
   },
   {
     "city": "台南市",
     "district": "善化區",
-    "median_total_price": 9800000,
-    "median_price_per_ping": 280507,
-    "average_monthly_rent": 16725,
+    "median_total_price": 14540000,
+    "median_price_per_ping": 337668,
+    "average_monthly_rent": 15248,
     "annual_disposable_income": 1044835,
     "income_year": "2025",
-    "price_income_ratio": 9.38
+    "price_income_ratio": 13.92
+  },
+  {
+    "city": "台南市",
+    "district": "大內區",
+    "median_total_price": 7500000,
+    "median_price_per_ping": 275821,
+    "average_monthly_rent": null,
+    "annual_disposable_income": 1044835,
+    "income_year": "2025",
+    "price_income_ratio": 7.18
   },
   {
     "city": "台南市",
     "district": "學甲區",
-    "median_total_price": 8450000,
-    "median_price_per_ping": 100962,
-    "average_monthly_rent": 9250,
+    "median_total_price": 6800000,
+    "median_price_per_ping": 107917,
+    "average_monthly_rent": 25300,
     "annual_disposable_income": 1044835,
     "income_year": "2025",
-    "price_income_ratio": 8.09
+    "price_income_ratio": 6.51
   },
   {
     "city": "台南市",
     "district": "安南區",
-    "median_total_price": 10890000,
-    "median_price_per_ping": 335258,
-    "average_monthly_rent": 18810,
+    "median_total_price": 12375000,
+    "median_price_per_ping": 309764,
+    "average_monthly_rent": 18412,
     "annual_disposable_income": 1044835,
     "income_year": "2025",
-    "price_income_ratio": 10.42
+    "price_income_ratio": 11.84
   },
   {
     "city": "台南市",
     "district": "安定區",
-    "median_total_price": 6540000,
-    "median_price_per_ping": 253157,
-    "average_monthly_rent": 17832,
+    "median_total_price": 9715000,
+    "median_price_per_ping": 297714,
+    "average_monthly_rent": 18900,
     "annual_disposable_income": 1044835,
     "income_year": "2025",
-    "price_income_ratio": 6.26
+    "price_income_ratio": 9.3
   },
   {
     "city": "台南市",
     "district": "安平區",
-    "median_total_price": 18263450,
-    "median_price_per_ping": 289364,
-    "average_monthly_rent": 15208,
+    "median_total_price": 17350000,
+    "median_price_per_ping": 288701,
+    "average_monthly_rent": 17680,
     "annual_disposable_income": 1044835,
     "income_year": "2025",
-    "price_income_ratio": 17.48
+    "price_income_ratio": 16.61
   },
   {
     "city": "台南市",
     "district": "官田區",
-    "median_total_price": 11600000,
-    "median_price_per_ping": 201415,
-    "average_monthly_rent": null,
-    "annual_disposable_income": 1044835,
-    "income_year": "2025",
-    "price_income_ratio": 11.1
-  },
-  {
-    "city": "台南市",
-    "district": "將軍區",
-    "median_total_price": 17000000,
-    "median_price_per_ping": 259888,
-    "average_monthly_rent": null,
-    "annual_disposable_income": 1044835,
-    "income_year": "2025",
-    "price_income_ratio": 16.27
-  },
-  {
-    "city": "台南市",
-    "district": "後壁區",
     "median_total_price": 5300000,
-    "median_price_per_ping": 95372,
-    "average_monthly_rent": null,
+    "median_price_per_ping": 166803,
+    "average_monthly_rent": 10000,
     "annual_disposable_income": 1044835,
     "income_year": "2025",
     "price_income_ratio": 5.07
   },
   {
     "city": "台南市",
-    "district": "新化區",
-    "median_total_price": 8890000,
-    "median_price_per_ping": 289636,
-    "average_monthly_rent": 18100,
+    "district": "後壁區",
+    "median_total_price": 8880000,
+    "median_price_per_ping": 215369,
+    "average_monthly_rent": null,
     "annual_disposable_income": 1044835,
     "income_year": "2025",
-    "price_income_ratio": 8.51
+    "price_income_ratio": 8.5
+  },
+  {
+    "city": "台南市",
+    "district": "新化區",
+    "median_total_price": 12300000,
+    "median_price_per_ping": 314797,
+    "average_monthly_rent": 12150,
+    "annual_disposable_income": 1044835,
+    "income_year": "2025",
+    "price_income_ratio": 11.77
   },
   {
     "city": "台南市",
     "district": "新市區",
-    "median_total_price": 11180000,
-    "median_price_per_ping": 288294,
-    "average_monthly_rent": 19964,
+    "median_total_price": 9200000,
+    "median_price_per_ping": 289917,
+    "average_monthly_rent": 14804,
     "annual_disposable_income": 1044835,
     "income_year": "2025",
-    "price_income_ratio": 10.7
+    "price_income_ratio": 8.81
   },
   {
     "city": "台南市",
     "district": "新營區",
-    "median_total_price": 8100000,
-    "median_price_per_ping": 174636,
-    "average_monthly_rent": 11878,
+    "median_total_price": 9800000,
+    "median_price_per_ping": 284354,
+    "average_monthly_rent": 11794,
     "annual_disposable_income": 1044835,
     "income_year": "2025",
-    "price_income_ratio": 7.75
+    "price_income_ratio": 9.38
   },
   {
     "city": "台南市",
     "district": "東區",
-    "median_total_price": 17080000,
-    "median_price_per_ping": 428830,
-    "average_monthly_rent": 14612,
+    "median_total_price": 21650000,
+    "median_price_per_ping": 476251,
+    "average_monthly_rent": 13876,
     "annual_disposable_income": 1044835,
     "income_year": "2025",
-    "price_income_ratio": 16.35
-  },
-  {
-    "city": "台南市",
-    "district": "東山區",
-    "median_total_price": 11500000,
-    "median_price_per_ping": 188734,
-    "average_monthly_rent": null,
-    "annual_disposable_income": 1044835,
-    "income_year": "2025",
-    "price_income_ratio": 11.01
+    "price_income_ratio": 20.72
   },
   {
     "city": "台南市",
     "district": "柳營區",
-    "median_total_price": 10100000,
-    "median_price_per_ping": 198453,
-    "average_monthly_rent": 12000,
-    "annual_disposable_income": 1044835,
-    "income_year": "2025",
-    "price_income_ratio": 9.67
-  },
-  {
-    "city": "台南市",
-    "district": "楠西區",
-    "median_total_price": 8800000,
-    "median_price_per_ping": 162119,
+    "median_total_price": 5375000,
+    "median_price_per_ping": 136873,
     "average_monthly_rent": null,
     "annual_disposable_income": 1044835,
     "income_year": "2025",
-    "price_income_ratio": 8.42
+    "price_income_ratio": 5.14
   },
   {
     "city": "台南市",
     "district": "歸仁區",
-    "median_total_price": 12100000,
-    "median_price_per_ping": 320122,
-    "average_monthly_rent": 17217,
+    "median_total_price": 10615000,
+    "median_price_per_ping": 312281,
+    "average_monthly_rent": 20455,
     "annual_disposable_income": 1044835,
     "income_year": "2025",
-    "price_income_ratio": 11.58
+    "price_income_ratio": 10.16
   },
   {
     "city": "台南市",
     "district": "永康區",
-    "median_total_price": 9300000,
-    "median_price_per_ping": 231058,
-    "average_monthly_rent": 13271,
+    "median_total_price": 12490000,
+    "median_price_per_ping": 321752,
+    "average_monthly_rent": 12472,
     "annual_disposable_income": 1044835,
     "income_year": "2025",
-    "price_income_ratio": 8.9
+    "price_income_ratio": 11.95
   },
   {
     "city": "台南市",
     "district": "玉井區",
-    "median_total_price": 11000000,
-    "median_price_per_ping": 284893,
-    "average_monthly_rent": 11000,
+    "median_total_price": 1600000,
+    "median_price_per_ping": 45874,
+    "average_monthly_rent": 9000,
     "annual_disposable_income": 1044835,
     "income_year": "2025",
-    "price_income_ratio": 10.53
+    "price_income_ratio": 1.53
   },
   {
     "city": "台南市",
     "district": "白河區",
-    "median_total_price": 11550000,
-    "median_price_per_ping": 237676,
-    "average_monthly_rent": null,
+    "median_total_price": 1600000,
+    "median_price_per_ping": 156572,
+    "average_monthly_rent": 22045,
     "annual_disposable_income": 1044835,
     "income_year": "2025",
-    "price_income_ratio": 11.05
+    "price_income_ratio": 1.53
   },
   {
     "city": "台南市",
     "district": "西港區",
-    "median_total_price": 12290000,
-    "median_price_per_ping": 279681,
-    "average_monthly_rent": 22800,
+    "median_total_price": 6880000,
+    "median_price_per_ping": 251656,
+    "average_monthly_rent": 14000,
     "annual_disposable_income": 1044835,
     "income_year": "2025",
-    "price_income_ratio": 11.76
+    "price_income_ratio": 6.58
   },
   {
     "city": "台南市",
     "district": "關廟區",
-    "median_total_price": 15500000,
-    "median_price_per_ping": 242473,
-    "average_monthly_rent": 8250,
+    "median_total_price": 15450000,
+    "median_price_per_ping": 276787,
+    "average_monthly_rent": 11000,
     "annual_disposable_income": 1044835,
     "income_year": "2025",
-    "price_income_ratio": 14.83
+    "price_income_ratio": 14.79
+  },
+  {
+    "city": "台南市",
+    "district": "鹽水區",
+    "median_total_price": 3200000,
+    "median_price_per_ping": 92420,
+    "average_monthly_rent": null,
+    "annual_disposable_income": 1044835,
+    "income_year": "2025",
+    "price_income_ratio": 3.06
   },
   {
     "city": "台南市",
     "district": "麻豆區",
-    "median_total_price": 12450000,
-    "median_price_per_ping": 229696,
-    "average_monthly_rent": 22333,
+    "median_total_price": 11730000,
+    "median_price_per_ping": 251261,
+    "average_monthly_rent": null,
     "annual_disposable_income": 1044835,
     "income_year": "2025",
-    "price_income_ratio": 11.92
+    "price_income_ratio": 11.23
   },
   {
     "city": "台東縣",
     "district": "卑南鄉",
-    "median_total_price": 5836000,
-    "median_price_per_ping": 129501,
+    "median_total_price": 11200000,
+    "median_price_per_ping": 217613,
     "average_monthly_rent": null,
     "annual_disposable_income": 825085,
     "income_year": "2025",
-    "price_income_ratio": 7.07
+    "price_income_ratio": 13.57
   },
   {
     "city": "台東縣",
     "district": "台東市",
-    "median_total_price": 8150000,
-    "median_price_per_ping": 239812,
-    "average_monthly_rent": 6875,
+    "median_total_price": 9040000,
+    "median_price_per_ping": 229015,
+    "average_monthly_rent": 10000,
     "annual_disposable_income": 825085,
     "income_year": "2025",
-    "price_income_ratio": 9.88
+    "price_income_ratio": 10.96
   },
   {
     "city": "台東縣",
-    "district": "池上鄉",
-    "median_total_price": 10000000,
-    "median_price_per_ping": 267114,
+    "district": "成功鎮",
+    "median_total_price": 6010000,
+    "median_price_per_ping": 149365,
     "average_monthly_rent": null,
     "annual_disposable_income": 825085,
     "income_year": "2025",
-    "price_income_ratio": 12.12
+    "price_income_ratio": 7.28
   },
   {
     "city": "嘉義市",
     "district": "嘉義市",
-    "median_total_price": 10070000,
-    "median_price_per_ping": 253823,
-    "average_monthly_rent": 10563,
+    "median_total_price": 8100000,
+    "median_price_per_ping": 216364,
+    "average_monthly_rent": 14023,
     "annual_disposable_income": 1213702,
     "income_year": "2025",
-    "price_income_ratio": 8.3
+    "price_income_ratio": 6.67
+  },
+  {
+    "city": "嘉義縣",
+    "district": "中埔鄉",
+    "median_total_price": 7717750,
+    "median_price_per_ping": 158185,
+    "average_monthly_rent": null,
+    "annual_disposable_income": 889260,
+    "income_year": "2025",
+    "price_income_ratio": 8.68
   },
   {
     "city": "嘉義縣",
     "district": "六腳鄉",
-    "median_total_price": 5125000,
-    "median_price_per_ping": 60526,
+    "median_total_price": 19630000,
+    "median_price_per_ping": 280317,
     "average_monthly_rent": null,
     "annual_disposable_income": 889260,
     "income_year": "2025",
-    "price_income_ratio": 5.76
+    "price_income_ratio": 22.07
   },
   {
     "city": "嘉義縣",
     "district": "大林鎮",
-    "median_total_price": 6500000,
-    "median_price_per_ping": 187451,
-    "average_monthly_rent": null,
+    "median_total_price": 6250000,
+    "median_price_per_ping": 259511,
+    "average_monthly_rent": 16700,
     "annual_disposable_income": 889260,
     "income_year": "2025",
-    "price_income_ratio": 7.31
+    "price_income_ratio": 7.03
   },
   {
     "city": "嘉義縣",
     "district": "太保市",
-    "median_total_price": 8500000,
-    "median_price_per_ping": 224340,
-    "average_monthly_rent": 23375,
+    "median_total_price": 6200000,
+    "median_price_per_ping": 208757,
+    "average_monthly_rent": 25812,
     "annual_disposable_income": 889260,
     "income_year": "2025",
-    "price_income_ratio": 9.56
+    "price_income_ratio": 6.97
   },
   {
     "city": "嘉義縣",
     "district": "新港鄉",
-    "median_total_price": 6880000,
-    "median_price_per_ping": 222013,
-    "average_monthly_rent": 24500,
+    "median_total_price": 14200000,
+    "median_price_per_ping": 263299,
+    "average_monthly_rent": null,
     "annual_disposable_income": 889260,
     "income_year": "2025",
-    "price_income_ratio": 7.74
+    "price_income_ratio": 15.97
   },
   {
     "city": "嘉義縣",
     "district": "朴子市",
-    "median_total_price": 6380000,
-    "median_price_per_ping": 227074,
-    "average_monthly_rent": 13033,
+    "median_total_price": 10000000,
+    "median_price_per_ping": 211739,
+    "average_monthly_rent": 22750,
     "annual_disposable_income": 889260,
     "income_year": "2025",
-    "price_income_ratio": 7.17
+    "price_income_ratio": 11.25
   },
   {
     "city": "嘉義縣",
-    "district": "梅山鄉",
-    "median_total_price": 14580000,
-    "median_price_per_ping": 273729,
-    "average_monthly_rent": 5500,
+    "district": "東石鄉",
+    "median_total_price": 16800000,
+    "median_price_per_ping": 322704,
+    "average_monthly_rent": null,
     "annual_disposable_income": 889260,
     "income_year": "2025",
-    "price_income_ratio": 16.4
+    "price_income_ratio": 18.89
   },
   {
     "city": "嘉義縣",
     "district": "民雄鄉",
-    "median_total_price": 8430000,
-    "median_price_per_ping": 236046,
-    "average_monthly_rent": 15667,
+    "median_total_price": 8765000,
+    "median_price_per_ping": 214732,
+    "average_monthly_rent": 9025,
     "annual_disposable_income": 889260,
     "income_year": "2025",
-    "price_income_ratio": 9.48
+    "price_income_ratio": 9.86
   },
   {
     "city": "嘉義縣",
     "district": "水上鄉",
-    "median_total_price": 7275000,
-    "median_price_per_ping": 233203,
-    "average_monthly_rent": null,
+    "median_total_price": 7650000,
+    "median_price_per_ping": 241379,
+    "average_monthly_rent": 24083,
     "annual_disposable_income": 889260,
     "income_year": "2025",
-    "price_income_ratio": 8.18
-  },
-  {
-    "city": "嘉義縣",
-    "district": "竹崎鄉",
-    "median_total_price": 2300000,
-    "median_price_per_ping": 87580,
-    "average_monthly_rent": 8000,
-    "annual_disposable_income": 889260,
-    "income_year": "2025",
-    "price_income_ratio": 2.59
+    "price_income_ratio": 8.6
   },
   {
     "city": "基隆市",
     "district": "七堵區",
-    "median_total_price": 10800000,
-    "median_price_per_ping": 409117,
-    "average_monthly_rent": 12750,
+    "median_total_price": 14850000,
+    "median_price_per_ping": 322179,
+    "average_monthly_rent": 14480,
     "annual_disposable_income": 982179,
     "income_year": "2025",
-    "price_income_ratio": 11.0
+    "price_income_ratio": 15.12
   },
   {
     "city": "基隆市",
     "district": "中山區",
     "median_total_price": 11300000,
-    "median_price_per_ping": 285817,
-    "average_monthly_rent": 13251,
+    "median_price_per_ping": 290655,
+    "average_monthly_rent": 14712,
     "annual_disposable_income": 982179,
     "income_year": "2025",
     "price_income_ratio": 11.51
@@ -942,518 +892,498 @@
   {
     "city": "基隆市",
     "district": "中正區",
-    "median_total_price": 5300000,
-    "median_price_per_ping": 164036,
-    "average_monthly_rent": 11765,
+    "median_total_price": 4435000,
+    "median_price_per_ping": 210040,
+    "average_monthly_rent": 12238,
     "annual_disposable_income": 982179,
     "income_year": "2025",
-    "price_income_ratio": 5.4
+    "price_income_ratio": 4.52
   },
   {
     "city": "基隆市",
     "district": "仁愛區",
-    "median_total_price": 10075000,
-    "median_price_per_ping": 325742,
-    "average_monthly_rent": 10133,
+    "median_total_price": 7000000,
+    "median_price_per_ping": 203421,
+    "average_monthly_rent": null,
     "annual_disposable_income": 982179,
     "income_year": "2025",
-    "price_income_ratio": 10.26
+    "price_income_ratio": 7.13
   },
   {
     "city": "基隆市",
     "district": "信義區",
-    "median_total_price": 6660000,
-    "median_price_per_ping": 265881,
-    "average_monthly_rent": 12710,
+    "median_total_price": 12355000,
+    "median_price_per_ping": 266927,
+    "average_monthly_rent": 13650,
     "annual_disposable_income": 982179,
     "income_year": "2025",
-    "price_income_ratio": 6.78
+    "price_income_ratio": 12.58
   },
   {
     "city": "基隆市",
     "district": "安樂區",
-    "median_total_price": 5350000,
-    "median_price_per_ping": 188291,
-    "average_monthly_rent": 15029,
+    "median_total_price": 11400000,
+    "median_price_per_ping": 286149,
+    "average_monthly_rent": 13314,
     "annual_disposable_income": 982179,
     "income_year": "2025",
-    "price_income_ratio": 5.45
+    "price_income_ratio": 11.61
   },
   {
     "city": "基隆市",
     "district": "暖暖區",
-    "median_total_price": 3450000,
-    "median_price_per_ping": 134802,
-    "average_monthly_rent": 11500,
+    "median_total_price": 7500000,
+    "median_price_per_ping": 195779,
+    "average_monthly_rent": 12812,
     "annual_disposable_income": 982179,
     "income_year": "2025",
-    "price_income_ratio": 3.51
+    "price_income_ratio": 7.64
   },
   {
     "city": "宜蘭縣",
     "district": "三星鄉",
-    "median_total_price": 11250000,
-    "median_price_per_ping": 220797,
-    "average_monthly_rent": 12500,
+    "median_total_price": 10100000,
+    "median_price_per_ping": 240438,
+    "average_monthly_rent": null,
     "annual_disposable_income": 997168,
     "income_year": "2025",
-    "price_income_ratio": 11.28
+    "price_income_ratio": 10.13
   },
   {
     "city": "宜蘭縣",
     "district": "五結鄉",
-    "median_total_price": 8765000,
-    "median_price_per_ping": 297574,
-    "average_monthly_rent": 8125,
+    "median_total_price": 12000000,
+    "median_price_per_ping": 282281,
+    "average_monthly_rent": 12250,
     "annual_disposable_income": 997168,
     "income_year": "2025",
-    "price_income_ratio": 8.79
+    "price_income_ratio": 12.03
   },
   {
     "city": "宜蘭縣",
     "district": "冬山鄉",
-    "median_total_price": 9065000,
-    "median_price_per_ping": 229041,
-    "average_monthly_rent": 10460,
+    "median_total_price": 11000000,
+    "median_price_per_ping": 228749,
+    "average_monthly_rent": 13000,
     "annual_disposable_income": 997168,
     "income_year": "2025",
-    "price_income_ratio": 9.09
+    "price_income_ratio": 11.03
   },
   {
     "city": "宜蘭縣",
     "district": "員山鄉",
-    "median_total_price": 9500000,
-    "median_price_per_ping": 272304,
-    "average_monthly_rent": 12000,
+    "median_total_price": 7320000,
+    "median_price_per_ping": 259835,
+    "average_monthly_rent": 15000,
     "annual_disposable_income": 997168,
     "income_year": "2025",
-    "price_income_ratio": 9.53
+    "price_income_ratio": 7.34
   },
   {
     "city": "宜蘭縣",
     "district": "壯圍鄉",
-    "median_total_price": 9000000,
-    "median_price_per_ping": 249744,
-    "average_monthly_rent": null,
+    "median_total_price": 8580000,
+    "median_price_per_ping": 263180,
+    "average_monthly_rent": 13917,
     "annual_disposable_income": 997168,
     "income_year": "2025",
-    "price_income_ratio": 9.03
+    "price_income_ratio": 8.6
   },
   {
     "city": "宜蘭縣",
     "district": "宜蘭市",
+    "median_total_price": 12750000,
+    "median_price_per_ping": 289964,
+    "average_monthly_rent": 12615,
+    "annual_disposable_income": 997168,
+    "income_year": "2025",
+    "price_income_ratio": 12.79
+  },
+  {
+    "city": "宜蘭縣",
+    "district": "礁溪鄉",
+    "median_total_price": 4600000,
+    "median_price_per_ping": 261193,
+    "average_monthly_rent": 17100,
+    "annual_disposable_income": 997168,
+    "income_year": "2025",
+    "price_income_ratio": 4.61
+  },
+  {
+    "city": "宜蘭縣",
+    "district": "羅東鎮",
     "median_total_price": 10680000,
-    "median_price_per_ping": 278033,
-    "average_monthly_rent": 15944,
+    "median_price_per_ping": 293914,
+    "average_monthly_rent": 13714,
     "annual_disposable_income": 997168,
     "income_year": "2025",
     "price_income_ratio": 10.71
   },
   {
     "city": "宜蘭縣",
-    "district": "礁溪鄉",
-    "median_total_price": 5180000,
-    "median_price_per_ping": 267385,
-    "average_monthly_rent": 14380,
-    "annual_disposable_income": 997168,
-    "income_year": "2025",
-    "price_income_ratio": 5.19
-  },
-  {
-    "city": "宜蘭縣",
-    "district": "羅東鎮",
-    "median_total_price": 8866200,
-    "median_price_per_ping": 245988,
-    "average_monthly_rent": 11673,
-    "annual_disposable_income": 997168,
-    "income_year": "2025",
-    "price_income_ratio": 8.89
-  },
-  {
-    "city": "宜蘭縣",
     "district": "蘇澳鎮",
-    "median_total_price": 7530000,
-    "median_price_per_ping": 203590,
-    "average_monthly_rent": 14000,
+    "median_total_price": 4890000,
+    "median_price_per_ping": 195554,
+    "average_monthly_rent": 7000,
     "annual_disposable_income": 997168,
     "income_year": "2025",
-    "price_income_ratio": 7.55
+    "price_income_ratio": 4.9
   },
   {
     "city": "宜蘭縣",
     "district": "頭城鎮",
-    "median_total_price": 18600000,
-    "median_price_per_ping": 237256,
-    "average_monthly_rent": null,
+    "median_total_price": 7450000,
+    "median_price_per_ping": 232664,
+    "average_monthly_rent": 22150,
     "annual_disposable_income": 997168,
     "income_year": "2025",
-    "price_income_ratio": 18.65
+    "price_income_ratio": 7.47
   },
   {
     "city": "屏東縣",
     "district": "九如鄉",
-    "median_total_price": 22000000,
-    "median_price_per_ping": 271676,
-    "average_monthly_rent": 6000,
+    "median_total_price": 13500000,
+    "median_price_per_ping": 235511,
+    "average_monthly_rent": null,
     "annual_disposable_income": 965466,
     "income_year": "2025",
-    "price_income_ratio": 22.79
+    "price_income_ratio": 13.98
   },
   {
     "city": "屏東縣",
     "district": "佳冬鄉",
-    "median_total_price": 6425000,
-    "median_price_per_ping": 130868,
+    "median_total_price": 1780000,
+    "median_price_per_ping": 46314,
     "average_monthly_rent": null,
     "annual_disposable_income": 965466,
     "income_year": "2025",
-    "price_income_ratio": 6.65
+    "price_income_ratio": 1.84
   },
   {
     "city": "屏東縣",
     "district": "內埔鄉",
-    "median_total_price": 5500000,
-    "median_price_per_ping": 154985,
-    "average_monthly_rent": 5620,
+    "median_total_price": 7800000,
+    "median_price_per_ping": 205666,
+    "average_monthly_rent": 5150,
     "annual_disposable_income": 965466,
     "income_year": "2025",
-    "price_income_ratio": 5.7
+    "price_income_ratio": 8.08
   },
   {
     "city": "屏東縣",
     "district": "南州鄉",
-    "median_total_price": 8180000,
-    "median_price_per_ping": 194850,
-    "average_monthly_rent": 10000,
+    "median_total_price": 5600000,
+    "median_price_per_ping": 185498,
+    "average_monthly_rent": null,
     "annual_disposable_income": 965466,
     "income_year": "2025",
-    "price_income_ratio": 8.47
+    "price_income_ratio": 5.8
   },
   {
     "city": "屏東縣",
     "district": "屏東市",
-    "median_total_price": 7750000,
-    "median_price_per_ping": 221853,
-    "average_monthly_rent": 13220,
+    "median_total_price": 7000000,
+    "median_price_per_ping": 214440,
+    "average_monthly_rent": 12550,
     "annual_disposable_income": 965466,
     "income_year": "2025",
-    "price_income_ratio": 8.03
+    "price_income_ratio": 7.25
   },
   {
     "city": "屏東縣",
     "district": "恆春鎮",
-    "median_total_price": 2750000,
-    "median_price_per_ping": 109575,
+    "median_total_price": 1400000,
+    "median_price_per_ping": 100413,
     "average_monthly_rent": null,
     "annual_disposable_income": 965466,
     "income_year": "2025",
-    "price_income_ratio": 2.85
+    "price_income_ratio": 1.45
   },
   {
     "city": "屏東縣",
     "district": "新園鄉",
-    "median_total_price": 3500000,
-    "median_price_per_ping": 136830,
-    "average_monthly_rent": null,
+    "median_total_price": 4700000,
+    "median_price_per_ping": 193223,
+    "average_monthly_rent": 8000,
     "annual_disposable_income": 965466,
     "income_year": "2025",
-    "price_income_ratio": 3.63
+    "price_income_ratio": 4.87
   },
   {
     "city": "屏東縣",
     "district": "新埤鄉",
-    "median_total_price": 4850000,
-    "median_price_per_ping": 96817,
+    "median_total_price": 12800000,
+    "median_price_per_ping": 223646,
     "average_monthly_rent": null,
     "annual_disposable_income": 965466,
     "income_year": "2025",
-    "price_income_ratio": 5.02
+    "price_income_ratio": 13.26
   },
   {
     "city": "屏東縣",
     "district": "東港鎮",
-    "median_total_price": 8545000,
-    "median_price_per_ping": 218745,
-    "average_monthly_rent": null,
+    "median_total_price": 8780000,
+    "median_price_per_ping": 205967,
+    "average_monthly_rent": 23500,
     "annual_disposable_income": 965466,
     "income_year": "2025",
-    "price_income_ratio": 8.85
+    "price_income_ratio": 9.09
   },
   {
     "city": "屏東縣",
     "district": "枋寮鄉",
-    "median_total_price": 1700844,
-    "median_price_per_ping": 63367,
+    "median_total_price": 18300000,
+    "median_price_per_ping": 100835,
     "average_monthly_rent": null,
     "annual_disposable_income": 965466,
     "income_year": "2025",
-    "price_income_ratio": 1.76
+    "price_income_ratio": 18.95
   },
   {
     "city": "屏東縣",
-    "district": "滿州鄉",
-    "median_total_price": 1000000,
-    "median_price_per_ping": 56605,
+    "district": "枋山鄉",
+    "median_total_price": 8000000,
+    "median_price_per_ping": 347977,
     "average_monthly_rent": null,
     "annual_disposable_income": 965466,
     "income_year": "2025",
-    "price_income_ratio": 1.04
+    "price_income_ratio": 8.29
+  },
+  {
+    "city": "屏東縣",
+    "district": "林邊鄉",
+    "median_total_price": 8090000,
+    "median_price_per_ping": 155975,
+    "average_monthly_rent": null,
+    "annual_disposable_income": 965466,
+    "income_year": "2025",
+    "price_income_ratio": 8.38
   },
   {
     "city": "屏東縣",
     "district": "潮州鎮",
-    "median_total_price": 9050000,
-    "median_price_per_ping": 181838,
-    "average_monthly_rent": 11750,
+    "median_total_price": 6380000,
+    "median_price_per_ping": 197808,
+    "average_monthly_rent": 16000,
     "annual_disposable_income": 965466,
     "income_year": "2025",
-    "price_income_ratio": 9.37
+    "price_income_ratio": 6.61
   },
   {
     "city": "屏東縣",
-    "district": "竹田鄉",
-    "median_total_price": 16500000,
-    "median_price_per_ping": 191610,
+    "district": "獅子鄉",
+    "median_total_price": 1500000,
+    "median_price_per_ping": 48559,
     "average_monthly_rent": null,
     "annual_disposable_income": 965466,
     "income_year": "2025",
-    "price_income_ratio": 17.09
+    "price_income_ratio": 1.55
   },
   {
     "city": "屏東縣",
     "district": "萬丹鄉",
-    "median_total_price": 10410000,
-    "median_price_per_ping": 228498,
+    "median_total_price": 7230000,
+    "median_price_per_ping": 234018,
     "average_monthly_rent": null,
     "annual_disposable_income": 965466,
     "income_year": "2025",
-    "price_income_ratio": 10.78
+    "price_income_ratio": 7.49
+  },
+  {
+    "city": "屏東縣",
+    "district": "萬巒鄉",
+    "median_total_price": 2360000,
+    "median_price_per_ping": 90026,
+    "average_monthly_rent": null,
+    "annual_disposable_income": 965466,
+    "income_year": "2025",
+    "price_income_ratio": 2.44
   },
   {
     "city": "屏東縣",
     "district": "里港鄉",
-    "median_total_price": 13250000,
-    "median_price_per_ping": 291388,
+    "median_total_price": 8930000,
+    "median_price_per_ping": 255745,
     "average_monthly_rent": null,
     "annual_disposable_income": 965466,
     "income_year": "2025",
-    "price_income_ratio": 13.72
+    "price_income_ratio": 9.25
   },
   {
     "city": "屏東縣",
     "district": "長治鄉",
-    "median_total_price": 8430000,
-    "median_price_per_ping": 240545,
-    "average_monthly_rent": 19000,
+    "median_total_price": 8200000,
+    "median_price_per_ping": 232721,
+    "average_monthly_rent": null,
     "annual_disposable_income": 965466,
     "income_year": "2025",
-    "price_income_ratio": 8.73
+    "price_income_ratio": 8.49
   },
   {
     "city": "屏東縣",
     "district": "高樹鄉",
-    "median_total_price": 2100000,
-    "median_price_per_ping": 26549,
+    "median_total_price": 4200000,
+    "median_price_per_ping": 104787,
     "average_monthly_rent": null,
     "annual_disposable_income": 965466,
     "income_year": "2025",
-    "price_income_ratio": 2.18
+    "price_income_ratio": 4.35
   },
   {
     "city": "屏東縣",
     "district": "鹽埔鄉",
-    "median_total_price": 4650000,
-    "median_price_per_ping": 142863,
+    "median_total_price": 1250000,
+    "median_price_per_ping": 105279,
     "average_monthly_rent": null,
     "annual_disposable_income": 965466,
     "income_year": "2025",
-    "price_income_ratio": 4.82
+    "price_income_ratio": 1.29
   },
   {
     "city": "屏東縣",
     "district": "麟洛鄉",
-    "median_total_price": 6240000,
-    "median_price_per_ping": 202858,
-    "average_monthly_rent": null,
+    "median_total_price": 8800000,
+    "median_price_per_ping": 198572,
+    "average_monthly_rent": 20000,
     "annual_disposable_income": 965466,
     "income_year": "2025",
-    "price_income_ratio": 6.46
+    "price_income_ratio": 9.11
   },
   {
     "city": "彰化縣",
     "district": "二林鎮",
-    "median_total_price": 6855000,
-    "median_price_per_ping": 232598,
-    "average_monthly_rent": 19267,
+    "median_total_price": 9960000,
+    "median_price_per_ping": 220157,
+    "average_monthly_rent": 24000,
     "annual_disposable_income": 922379,
     "income_year": "2025",
-    "price_income_ratio": 7.43
-  },
-  {
-    "city": "彰化縣",
-    "district": "二水鄉",
-    "median_total_price": 10050000,
-    "median_price_per_ping": 192914,
-    "average_monthly_rent": null,
-    "annual_disposable_income": 922379,
-    "income_year": "2025",
-    "price_income_ratio": 10.9
+    "price_income_ratio": 10.8
   },
   {
     "city": "彰化縣",
     "district": "伸港鄉",
-    "median_total_price": 14950000,
-    "median_price_per_ping": 246000,
-    "average_monthly_rent": null,
+    "median_total_price": 11350000,
+    "median_price_per_ping": 227707,
+    "average_monthly_rent": 5500,
     "annual_disposable_income": 922379,
     "income_year": "2025",
-    "price_income_ratio": 16.21
+    "price_income_ratio": 12.31
   },
   {
     "city": "彰化縣",
     "district": "北斗鎮",
-    "median_total_price": 7200000,
-    "median_price_per_ping": 184172,
-    "average_monthly_rent": null,
+    "median_total_price": 8800000,
+    "median_price_per_ping": 247699,
+    "average_monthly_rent": 12500,
     "annual_disposable_income": 922379,
     "income_year": "2025",
-    "price_income_ratio": 7.81
+    "price_income_ratio": 9.54
   },
   {
     "city": "彰化縣",
     "district": "和美鎮",
-    "median_total_price": 10080000,
-    "median_price_per_ping": 292350,
-    "average_monthly_rent": 16500,
+    "median_total_price": 9300000,
+    "median_price_per_ping": 278717,
+    "average_monthly_rent": 10250,
     "annual_disposable_income": 922379,
     "income_year": "2025",
-    "price_income_ratio": 10.93
+    "price_income_ratio": 10.08
   },
   {
     "city": "彰化縣",
     "district": "員林市",
-    "median_total_price": 12700000,
-    "median_price_per_ping": 290866,
-    "average_monthly_rent": 12022,
+    "median_total_price": 12270000,
+    "median_price_per_ping": 332360,
+    "average_monthly_rent": 13083,
     "annual_disposable_income": 922379,
     "income_year": "2025",
-    "price_income_ratio": 13.77
+    "price_income_ratio": 13.3
   },
   {
     "city": "彰化縣",
     "district": "埔心鄉",
-    "median_total_price": 13065000,
-    "median_price_per_ping": 276696,
-    "average_monthly_rent": 19500,
+    "median_total_price": 18500000,
+    "median_price_per_ping": 236483,
+    "average_monthly_rent": null,
     "annual_disposable_income": 922379,
     "income_year": "2025",
-    "price_income_ratio": 14.16
+    "price_income_ratio": 20.06
   },
   {
     "city": "彰化縣",
     "district": "埔鹽鄉",
-    "median_total_price": 11800000,
-    "median_price_per_ping": 225613,
+    "median_total_price": 13980000,
+    "median_price_per_ping": 227369,
     "average_monthly_rent": null,
     "annual_disposable_income": 922379,
     "income_year": "2025",
-    "price_income_ratio": 12.79
+    "price_income_ratio": 15.16
   },
   {
     "city": "彰化縣",
     "district": "埤頭鄉",
-    "median_total_price": 4685000,
-    "median_price_per_ping": 158841,
+    "median_total_price": 16880000,
+    "median_price_per_ping": 261071,
     "average_monthly_rent": null,
     "annual_disposable_income": 922379,
     "income_year": "2025",
-    "price_income_ratio": 5.08
+    "price_income_ratio": 18.3
   },
   {
     "city": "彰化縣",
     "district": "大村鄉",
-    "median_total_price": 9620000,
-    "median_price_per_ping": 234625,
-    "average_monthly_rent": 5800,
+    "median_total_price": 9170000,
+    "median_price_per_ping": 237418,
+    "average_monthly_rent": 5250,
     "annual_disposable_income": 922379,
     "income_year": "2025",
-    "price_income_ratio": 10.43
+    "price_income_ratio": 9.94
   },
   {
     "city": "彰化縣",
     "district": "彰化市",
-    "median_total_price": 13000000,
-    "median_price_per_ping": 238450,
-    "average_monthly_rent": 12576,
+    "median_total_price": 11550000,
+    "median_price_per_ping": 314509,
+    "average_monthly_rent": 11307,
     "annual_disposable_income": 922379,
     "income_year": "2025",
-    "price_income_ratio": 14.09
+    "price_income_ratio": 12.52
   },
   {
     "city": "彰化縣",
     "district": "永靖鄉",
-    "median_total_price": 7380000,
-    "median_price_per_ping": 161835,
-    "average_monthly_rent": 20000,
+    "median_total_price": 8590000,
+    "median_price_per_ping": 216398,
+    "average_monthly_rent": null,
     "annual_disposable_income": 922379,
     "income_year": "2025",
-    "price_income_ratio": 8.0
+    "price_income_ratio": 9.31
   },
   {
     "city": "彰化縣",
     "district": "溪州鄉",
-    "median_total_price": 12290000,
-    "median_price_per_ping": 246843,
-    "average_monthly_rent": 11000,
+    "median_total_price": 12800000,
+    "median_price_per_ping": 242988,
+    "average_monthly_rent": null,
     "annual_disposable_income": 922379,
     "income_year": "2025",
-    "price_income_ratio": 13.32
+    "price_income_ratio": 13.88
   },
   {
     "city": "彰化縣",
     "district": "溪湖鎮",
-    "median_total_price": 13340000,
-    "median_price_per_ping": 294198,
-    "average_monthly_rent": 5800,
+    "median_total_price": 11950000,
+    "median_price_per_ping": 261336,
+    "average_monthly_rent": 12833,
     "annual_disposable_income": 922379,
     "income_year": "2025",
-    "price_income_ratio": 14.46
+    "price_income_ratio": 12.96
   },
   {
     "city": "彰化縣",
     "district": "田中鎮",
-    "median_total_price": 9800000,
-    "median_price_per_ping": 265253,
-    "average_monthly_rent": null,
-    "annual_disposable_income": 922379,
-    "income_year": "2025",
-    "price_income_ratio": 10.62
-  },
-  {
-    "city": "彰化縣",
-    "district": "田尾鄉",
-    "median_total_price": 11300000,
-    "median_price_per_ping": 596255,
-    "average_monthly_rent": null,
-    "annual_disposable_income": 922379,
-    "income_year": "2025",
-    "price_income_ratio": 12.25
-  },
-  {
-    "city": "彰化縣",
-    "district": "社頭鄉",
-    "median_total_price": 8090000,
-    "median_price_per_ping": 226174,
-    "average_monthly_rent": null,
-    "annual_disposable_income": 922379,
-    "income_year": "2025",
-    "price_income_ratio": 8.77
-  },
-  {
-    "city": "彰化縣",
-    "district": "福興鄉",
     "median_total_price": 5300000,
-    "median_price_per_ping": 152592,
+    "median_price_per_ping": 200694,
     "average_monthly_rent": null,
     "annual_disposable_income": 922379,
     "income_year": "2025",
@@ -1461,910 +1391,910 @@
   },
   {
     "city": "彰化縣",
-    "district": "秀水鄉",
-    "median_total_price": 10500000,
-    "median_price_per_ping": 257633,
-    "average_monthly_rent": 14450,
+    "district": "田尾鄉",
+    "median_total_price": 4250000,
+    "median_price_per_ping": 149084,
+    "average_monthly_rent": null,
     "annual_disposable_income": 922379,
     "income_year": "2025",
-    "price_income_ratio": 11.38
+    "price_income_ratio": 4.61
   },
   {
     "city": "彰化縣",
-    "district": "線西鄉",
-    "median_total_price": 13500000,
-    "median_price_per_ping": 236817,
-    "average_monthly_rent": 15000,
+    "district": "社頭鄉",
+    "median_total_price": 12000000,
+    "median_price_per_ping": 252588,
+    "average_monthly_rent": null,
     "annual_disposable_income": 922379,
     "income_year": "2025",
-    "price_income_ratio": 14.64
+    "price_income_ratio": 13.01
+  },
+  {
+    "city": "彰化縣",
+    "district": "福興鄉",
+    "median_total_price": 7900000,
+    "median_price_per_ping": 289980,
+    "average_monthly_rent": null,
+    "annual_disposable_income": 922379,
+    "income_year": "2025",
+    "price_income_ratio": 8.56
+  },
+  {
+    "city": "彰化縣",
+    "district": "秀水鄉",
+    "median_total_price": 12250000,
+    "median_price_per_ping": 226278,
+    "average_monthly_rent": null,
+    "annual_disposable_income": 922379,
+    "income_year": "2025",
+    "price_income_ratio": 13.28
+  },
+  {
+    "city": "彰化縣",
+    "district": "竹塘鄉",
+    "median_total_price": 8050000,
+    "median_price_per_ping": 213289,
+    "average_monthly_rent": null,
+    "annual_disposable_income": 922379,
+    "income_year": "2025",
+    "price_income_ratio": 8.73
   },
   {
     "city": "彰化縣",
     "district": "芬園鄉",
-    "median_total_price": 3600000,
-    "median_price_per_ping": 88807,
-    "average_monthly_rent": 13650,
+    "median_total_price": 7680000,
+    "median_price_per_ping": 274767,
+    "average_monthly_rent": null,
     "annual_disposable_income": 922379,
     "income_year": "2025",
-    "price_income_ratio": 3.9
+    "price_income_ratio": 8.33
   },
   {
     "city": "彰化縣",
     "district": "花壇鄉",
-    "median_total_price": 11900000,
-    "median_price_per_ping": 252698,
-    "average_monthly_rent": 17000,
+    "median_total_price": 7440000,
+    "median_price_per_ping": 232397,
+    "average_monthly_rent": null,
     "annual_disposable_income": 922379,
     "income_year": "2025",
-    "price_income_ratio": 12.9
+    "price_income_ratio": 8.07
   },
   {
     "city": "彰化縣",
     "district": "芳苑鄉",
-    "median_total_price": 3000000,
-    "median_price_per_ping": 69580,
+    "median_total_price": 3940000,
+    "median_price_per_ping": 124868,
     "average_monthly_rent": null,
     "annual_disposable_income": 922379,
     "income_year": "2025",
-    "price_income_ratio": 3.25
+    "price_income_ratio": 4.27
   },
   {
     "city": "彰化縣",
     "district": "鹿港鎮",
-    "median_total_price": 4000000,
-    "median_price_per_ping": 114985,
-    "average_monthly_rent": 14250,
+    "median_total_price": 11465000,
+    "median_price_per_ping": 231888,
+    "average_monthly_rent": 19000,
     "annual_disposable_income": 922379,
     "income_year": "2025",
-    "price_income_ratio": 4.34
+    "price_income_ratio": 12.43
   },
   {
     "city": "新北市",
     "district": "三峽區",
-    "median_total_price": 12740000,
-    "median_price_per_ping": 392387,
-    "average_monthly_rent": 17799,
+    "median_total_price": 9200000,
+    "median_price_per_ping": 420668,
+    "average_monthly_rent": 18456,
     "annual_disposable_income": 1263026,
     "income_year": "2025",
-    "price_income_ratio": 10.09
+    "price_income_ratio": 7.28
   },
   {
     "city": "新北市",
     "district": "三芝區",
-    "median_total_price": 4080000,
-    "median_price_per_ping": 136165,
-    "average_monthly_rent": 8048,
+    "median_total_price": 3325000,
+    "median_price_per_ping": 136264,
+    "average_monthly_rent": 9607,
     "annual_disposable_income": 1263026,
     "income_year": "2025",
-    "price_income_ratio": 3.23
+    "price_income_ratio": 2.63
   },
   {
     "city": "新北市",
     "district": "三重區",
-    "median_total_price": 19440000,
-    "median_price_per_ping": 680423,
-    "average_monthly_rent": 20495,
+    "median_total_price": 16740000,
+    "median_price_per_ping": 621117,
+    "average_monthly_rent": 20749,
     "annual_disposable_income": 1263026,
     "income_year": "2025",
-    "price_income_ratio": 15.39
+    "price_income_ratio": 13.25
   },
   {
     "city": "新北市",
     "district": "中和區",
-    "median_total_price": 17915000,
-    "median_price_per_ping": 601676,
-    "average_monthly_rent": 21608,
+    "median_total_price": 18790000,
+    "median_price_per_ping": 595506,
+    "average_monthly_rent": 22989,
     "annual_disposable_income": 1263026,
     "income_year": "2025",
-    "price_income_ratio": 14.18
+    "price_income_ratio": 14.88
   },
   {
     "city": "新北市",
     "district": "五股區",
-    "median_total_price": 15540000,
-    "median_price_per_ping": 396084,
-    "average_monthly_rent": 20780,
+    "median_total_price": 14100000,
+    "median_price_per_ping": 463494,
+    "average_monthly_rent": 20626,
     "annual_disposable_income": 1263026,
     "income_year": "2025",
-    "price_income_ratio": 12.3
+    "price_income_ratio": 11.16
   },
   {
     "city": "新北市",
     "district": "八里區",
-    "median_total_price": 10455000,
-    "median_price_per_ping": 303712,
-    "average_monthly_rent": 15911,
+    "median_total_price": 11365000,
+    "median_price_per_ping": 319514,
+    "average_monthly_rent": 18975,
     "annual_disposable_income": 1263026,
     "income_year": "2025",
-    "price_income_ratio": 8.28
+    "price_income_ratio": 9.0
   },
   {
     "city": "新北市",
     "district": "土城區",
-    "median_total_price": 18200000,
-    "median_price_per_ping": 560172,
-    "average_monthly_rent": 22382,
+    "median_total_price": 14360000,
+    "median_price_per_ping": 463491,
+    "average_monthly_rent": 22008,
     "annual_disposable_income": 1263026,
     "income_year": "2025",
-    "price_income_ratio": 14.41
+    "price_income_ratio": 11.37
   },
   {
     "city": "新北市",
     "district": "新店區",
-    "median_total_price": 21800000,
-    "median_price_per_ping": 664526,
-    "average_monthly_rent": 25663,
+    "median_total_price": 18010000,
+    "median_price_per_ping": 636306,
+    "average_monthly_rent": 22716,
     "annual_disposable_income": 1263026,
     "income_year": "2025",
-    "price_income_ratio": 17.26
+    "price_income_ratio": 14.26
   },
   {
     "city": "新北市",
     "district": "新莊區",
-    "median_total_price": 18920000,
-    "median_price_per_ping": 599997,
-    "average_monthly_rent": 22489,
+    "median_total_price": 18680000,
+    "median_price_per_ping": 546539,
+    "average_monthly_rent": 21560,
     "annual_disposable_income": 1263026,
     "income_year": "2025",
-    "price_income_ratio": 14.98
+    "price_income_ratio": 14.79
   },
   {
     "city": "新北市",
     "district": "板橋區",
-    "median_total_price": 20880000,
-    "median_price_per_ping": 665021,
-    "average_monthly_rent": 22576,
+    "median_total_price": 21025000,
+    "median_price_per_ping": 702585,
+    "average_monthly_rent": 21519,
     "annual_disposable_income": 1263026,
     "income_year": "2025",
-    "price_income_ratio": 16.53
+    "price_income_ratio": 16.65
   },
   {
     "city": "新北市",
     "district": "林口區",
-    "median_total_price": 18785000,
-    "median_price_per_ping": 504466,
-    "average_monthly_rent": 26781,
+    "median_total_price": 18600000,
+    "median_price_per_ping": 527098,
+    "average_monthly_rent": 30268,
     "annual_disposable_income": 1263026,
     "income_year": "2025",
-    "price_income_ratio": 14.87
+    "price_income_ratio": 14.73
   },
   {
     "city": "新北市",
     "district": "樹林區",
-    "median_total_price": 14940000,
-    "median_price_per_ping": 423068,
-    "average_monthly_rent": 19159,
+    "median_total_price": 13500000,
+    "median_price_per_ping": 415805,
+    "average_monthly_rent": 19161,
     "annual_disposable_income": 1263026,
     "income_year": "2025",
-    "price_income_ratio": 11.83
+    "price_income_ratio": 10.69
   },
   {
     "city": "新北市",
     "district": "永和區",
-    "median_total_price": 19350000,
-    "median_price_per_ping": 587752,
-    "average_monthly_rent": 21944,
+    "median_total_price": 22250000,
+    "median_price_per_ping": 662236,
+    "average_monthly_rent": 22938,
     "annual_disposable_income": 1263026,
     "income_year": "2025",
-    "price_income_ratio": 15.32
+    "price_income_ratio": 17.62
   },
   {
     "city": "新北市",
     "district": "汐止區",
-    "median_total_price": 15850000,
-    "median_price_per_ping": 380357,
-    "average_monthly_rent": 20950,
+    "median_total_price": 14400000,
+    "median_price_per_ping": 410010,
+    "average_monthly_rent": 19956,
     "annual_disposable_income": 1263026,
     "income_year": "2025",
-    "price_income_ratio": 12.55
+    "price_income_ratio": 11.4
   },
   {
     "city": "新北市",
     "district": "泰山區",
-    "median_total_price": 25125000,
-    "median_price_per_ping": 563889,
-    "average_monthly_rent": 20169,
+    "median_total_price": 22950000,
+    "median_price_per_ping": 570747,
+    "average_monthly_rent": 18208,
     "annual_disposable_income": 1263026,
     "income_year": "2025",
-    "price_income_ratio": 19.89
+    "price_income_ratio": 18.17
   },
   {
     "city": "新北市",
     "district": "淡水區",
-    "median_total_price": 11380000,
-    "median_price_per_ping": 334691,
-    "average_monthly_rent": 16277,
+    "median_total_price": 10750000,
+    "median_price_per_ping": 357521,
+    "average_monthly_rent": 17328,
     "annual_disposable_income": 1263026,
     "income_year": "2025",
-    "price_income_ratio": 9.01
+    "price_income_ratio": 8.51
   },
   {
     "city": "新北市",
     "district": "深坑區",
-    "median_total_price": 22100000,
-    "median_price_per_ping": 395821,
-    "average_monthly_rent": 22500,
+    "median_total_price": 11800000,
+    "median_price_per_ping": 388769,
+    "average_monthly_rent": 24667,
     "annual_disposable_income": 1263026,
     "income_year": "2025",
-    "price_income_ratio": 17.5
+    "price_income_ratio": 9.34
   },
   {
     "city": "新北市",
     "district": "瑞芳區",
+    "median_total_price": 5000000,
+    "median_price_per_ping": 88747,
+    "average_monthly_rent": 12500,
+    "annual_disposable_income": 1263026,
+    "income_year": "2025",
+    "price_income_ratio": 3.96
+  },
+  {
+    "city": "新北市",
+    "district": "萬里區",
+    "median_total_price": 5320000,
+    "median_price_per_ping": 157673,
+    "average_monthly_rent": 8300,
+    "annual_disposable_income": 1263026,
+    "income_year": "2025",
+    "price_income_ratio": 4.21
+  },
+  {
+    "city": "新北市",
+    "district": "蘆洲區",
+    "median_total_price": 12800000,
+    "median_price_per_ping": 431174,
+    "average_monthly_rent": 22642,
+    "annual_disposable_income": 1263026,
+    "income_year": "2025",
+    "price_income_ratio": 10.13
+  },
+  {
+    "city": "新北市",
+    "district": "貢寮區",
+    "median_total_price": 2000000,
+    "median_price_per_ping": 75312,
+    "average_monthly_rent": null,
+    "annual_disposable_income": 1263026,
+    "income_year": "2025",
+    "price_income_ratio": 1.58
+  },
+  {
+    "city": "新北市",
+    "district": "金山區",
     "median_total_price": 6000000,
-    "median_price_per_ping": 114352,
-    "average_monthly_rent": 10444,
+    "median_price_per_ping": 152787,
+    "average_monthly_rent": 7800,
     "annual_disposable_income": 1263026,
     "income_year": "2025",
     "price_income_ratio": 4.75
   },
   {
     "city": "新北市",
-    "district": "石門區",
-    "median_total_price": 415000,
-    "median_price_per_ping": 27405,
-    "average_monthly_rent": null,
-    "annual_disposable_income": 1263026,
-    "income_year": "2025",
-    "price_income_ratio": 0.33
-  },
-  {
-    "city": "新北市",
-    "district": "萬里區",
-    "median_total_price": 6600000,
-    "median_price_per_ping": 190152,
-    "average_monthly_rent": 8223,
-    "annual_disposable_income": 1263026,
-    "income_year": "2025",
-    "price_income_ratio": 5.23
-  },
-  {
-    "city": "新北市",
-    "district": "蘆洲區",
-    "median_total_price": 14767000,
-    "median_price_per_ping": 427683,
-    "average_monthly_rent": 24564,
-    "annual_disposable_income": 1263026,
-    "income_year": "2025",
-    "price_income_ratio": 11.69
-  },
-  {
-    "city": "新北市",
     "district": "雙溪區",
-    "median_total_price": 13800000,
-    "median_price_per_ping": 223025,
-    "average_monthly_rent": null,
+    "median_total_price": 2600000,
+    "median_price_per_ping": 102810,
+    "average_monthly_rent": 6000,
     "annual_disposable_income": 1263026,
     "income_year": "2025",
-    "price_income_ratio": 10.93
+    "price_income_ratio": 2.06
   },
   {
     "city": "新北市",
     "district": "鶯歌區",
-    "median_total_price": 14450000,
-    "median_price_per_ping": 436304,
-    "average_monthly_rent": 17906,
+    "median_total_price": 8520000,
+    "median_price_per_ping": 299397,
+    "average_monthly_rent": 17932,
     "annual_disposable_income": 1263026,
     "income_year": "2025",
-    "price_income_ratio": 11.44
+    "price_income_ratio": 6.75
   },
   {
     "city": "新竹市",
     "district": "新竹市",
-    "median_total_price": 30760000,
-    "median_price_per_ping": 734182,
-    "average_monthly_rent": 19184,
+    "median_total_price": 23745000,
+    "median_price_per_ping": 541939,
+    "average_monthly_rent": 20909,
     "annual_disposable_income": 1604946,
     "income_year": "2025",
-    "price_income_ratio": 19.17
+    "price_income_ratio": 14.79
   },
   {
     "city": "新竹縣",
     "district": "北埔鄉",
-    "median_total_price": 16600000,
-    "median_price_per_ping": 274972,
+    "median_total_price": 12800000,
+    "median_price_per_ping": 210574,
     "average_monthly_rent": null,
     "annual_disposable_income": 1569915,
     "income_year": "2025",
-    "price_income_ratio": 10.57
+    "price_income_ratio": 8.15
   },
   {
     "city": "新竹縣",
     "district": "寶山鄉",
-    "median_total_price": 39540000,
-    "median_price_per_ping": 529709,
-    "average_monthly_rent": 45000,
+    "median_total_price": 14320000,
+    "median_price_per_ping": 203907,
+    "average_monthly_rent": null,
     "annual_disposable_income": 1569915,
     "income_year": "2025",
-    "price_income_ratio": 25.19
+    "price_income_ratio": 9.12
+  },
+  {
+    "city": "新竹縣",
+    "district": "峨眉鄉",
+    "median_total_price": 2200000,
+    "median_price_per_ping": 61498,
+    "average_monthly_rent": null,
+    "annual_disposable_income": 1569915,
+    "income_year": "2025",
+    "price_income_ratio": 1.4
   },
   {
     "city": "新竹縣",
     "district": "新埔鎮",
-    "median_total_price": 37490000,
-    "median_price_per_ping": 465481,
-    "average_monthly_rent": 22781,
+    "median_total_price": 15500000,
+    "median_price_per_ping": 333898,
+    "average_monthly_rent": null,
     "annual_disposable_income": 1569915,
     "income_year": "2025",
-    "price_income_ratio": 23.88
+    "price_income_ratio": 9.87
   },
   {
     "city": "新竹縣",
     "district": "新豐鄉",
-    "median_total_price": 11405000,
-    "median_price_per_ping": 319752,
-    "average_monthly_rent": 12520,
+    "median_total_price": 13070000,
+    "median_price_per_ping": 345517,
+    "average_monthly_rent": 16333,
     "annual_disposable_income": 1569915,
     "income_year": "2025",
-    "price_income_ratio": 7.26
+    "price_income_ratio": 8.33
+  },
+  {
+    "city": "新竹縣",
+    "district": "橫山鄉",
+    "median_total_price": 14500000,
+    "median_price_per_ping": 277488,
+    "average_monthly_rent": null,
+    "annual_disposable_income": 1569915,
+    "income_year": "2025",
+    "price_income_ratio": 9.24
   },
   {
     "city": "新竹縣",
     "district": "湖口鄉",
-    "median_total_price": 11920000,
-    "median_price_per_ping": 310268,
-    "average_monthly_rent": 13175,
+    "median_total_price": 10000000,
+    "median_price_per_ping": 297283,
+    "average_monthly_rent": 15178,
     "annual_disposable_income": 1569915,
     "income_year": "2025",
-    "price_income_ratio": 7.59
+    "price_income_ratio": 6.37
   },
   {
     "city": "新竹縣",
     "district": "竹北市",
-    "median_total_price": 25000000,
-    "median_price_per_ping": 529478,
-    "average_monthly_rent": 25497,
+    "median_total_price": 22500000,
+    "median_price_per_ping": 458582,
+    "average_monthly_rent": 24991,
     "annual_disposable_income": 1569915,
     "income_year": "2025",
-    "price_income_ratio": 15.92
+    "price_income_ratio": 14.33
   },
   {
     "city": "新竹縣",
     "district": "竹東鎮",
-    "median_total_price": 14810000,
-    "median_price_per_ping": 381521,
-    "average_monthly_rent": 21005,
+    "median_total_price": 16540000,
+    "median_price_per_ping": 434924,
+    "average_monthly_rent": 18511,
     "annual_disposable_income": 1569915,
     "income_year": "2025",
-    "price_income_ratio": 9.43
+    "price_income_ratio": 10.54
   },
   {
     "city": "新竹縣",
     "district": "芎林鄉",
-    "median_total_price": 11600000,
-    "median_price_per_ping": 459927,
-    "average_monthly_rent": 15000,
+    "median_total_price": 12970000,
+    "median_price_per_ping": 341626,
+    "average_monthly_rent": 8000,
     "annual_disposable_income": 1569915,
     "income_year": "2025",
-    "price_income_ratio": 7.39
+    "price_income_ratio": 8.26
   },
   {
     "city": "新竹縣",
     "district": "關西鎮",
-    "median_total_price": 8570000,
-    "median_price_per_ping": 269517,
-    "average_monthly_rent": 35000,
+    "median_total_price": 3000000,
+    "median_price_per_ping": 69997,
+    "average_monthly_rent": 30000,
     "annual_disposable_income": 1569915,
     "income_year": "2025",
-    "price_income_ratio": 5.46
+    "price_income_ratio": 1.91
   },
   {
     "city": "桃園市",
     "district": "中壢區",
-    "median_total_price": 14900000,
-    "median_price_per_ping": 386013,
-    "average_monthly_rent": 14322,
+    "median_total_price": 15000000,
+    "median_price_per_ping": 395114,
+    "average_monthly_rent": 14584,
     "annual_disposable_income": 1281683,
     "income_year": "2025",
-    "price_income_ratio": 11.63
+    "price_income_ratio": 11.7
   },
   {
     "city": "桃園市",
     "district": "八德區",
-    "median_total_price": 13350000,
-    "median_price_per_ping": 370276,
-    "average_monthly_rent": 16686,
+    "median_total_price": 13860000,
+    "median_price_per_ping": 435871,
+    "average_monthly_rent": 17281,
     "annual_disposable_income": 1281683,
     "income_year": "2025",
-    "price_income_ratio": 10.42
+    "price_income_ratio": 10.81
   },
   {
     "city": "桃園市",
     "district": "大園區",
-    "median_total_price": 11850000,
-    "median_price_per_ping": 338069,
-    "average_monthly_rent": 18744,
+    "median_total_price": 10990000,
+    "median_price_per_ping": 339823,
+    "average_monthly_rent": 16835,
     "annual_disposable_income": 1281683,
     "income_year": "2025",
-    "price_income_ratio": 9.25
+    "price_income_ratio": 8.57
   },
   {
     "city": "桃園市",
     "district": "大溪區",
-    "median_total_price": 9540000,
-    "median_price_per_ping": 263240,
-    "average_monthly_rent": 20605,
+    "median_total_price": 8775000,
+    "median_price_per_ping": 262759,
+    "average_monthly_rent": 11589,
     "annual_disposable_income": 1281683,
     "income_year": "2025",
-    "price_income_ratio": 7.44
+    "price_income_ratio": 6.85
   },
   {
     "city": "桃園市",
     "district": "平鎮區",
-    "median_total_price": 7680000,
-    "median_price_per_ping": 253223,
-    "average_monthly_rent": 13970,
+    "median_total_price": 10240000,
+    "median_price_per_ping": 282767,
+    "average_monthly_rent": 16248,
     "annual_disposable_income": 1281683,
     "income_year": "2025",
-    "price_income_ratio": 5.99
+    "price_income_ratio": 7.99
   },
   {
     "city": "桃園市",
     "district": "新屋區",
-    "median_total_price": 8190000,
-    "median_price_per_ping": 285719,
-    "average_monthly_rent": 13600,
+    "median_total_price": 11390000,
+    "median_price_per_ping": 290235,
+    "average_monthly_rent": 20100,
     "annual_disposable_income": 1281683,
     "income_year": "2025",
-    "price_income_ratio": 6.39
+    "price_income_ratio": 8.89
   },
   {
     "city": "桃園市",
     "district": "桃園區",
-    "median_total_price": 18405000,
-    "median_price_per_ping": 420988,
-    "average_monthly_rent": 15954,
+    "median_total_price": 17400000,
+    "median_price_per_ping": 416205,
+    "average_monthly_rent": 17551,
     "annual_disposable_income": 1281683,
     "income_year": "2025",
-    "price_income_ratio": 14.36
+    "price_income_ratio": 13.58
   },
   {
     "city": "桃園市",
     "district": "楊梅區",
-    "median_total_price": 7970000,
-    "median_price_per_ping": 233891,
-    "average_monthly_rent": 14928,
+    "median_total_price": 8612000,
+    "median_price_per_ping": 245464,
+    "average_monthly_rent": 14237,
     "annual_disposable_income": 1281683,
     "income_year": "2025",
-    "price_income_ratio": 6.22
+    "price_income_ratio": 6.72
   },
   {
     "city": "桃園市",
     "district": "蘆竹區",
-    "median_total_price": 11900000,
-    "median_price_per_ping": 330212,
-    "average_monthly_rent": 18600,
+    "median_total_price": 15610000,
+    "median_price_per_ping": 383598,
+    "average_monthly_rent": 16415,
     "annual_disposable_income": 1281683,
     "income_year": "2025",
-    "price_income_ratio": 9.28
+    "price_income_ratio": 12.18
   },
   {
     "city": "桃園市",
     "district": "觀音區",
-    "median_total_price": 6275000,
-    "median_price_per_ping": 262737,
-    "average_monthly_rent": 13768,
+    "median_total_price": 6580000,
+    "median_price_per_ping": 262043,
+    "average_monthly_rent": 13384,
     "annual_disposable_income": 1281683,
     "income_year": "2025",
-    "price_income_ratio": 4.9
+    "price_income_ratio": 5.13
   },
   {
     "city": "桃園市",
     "district": "龍潭區",
-    "median_total_price": 8535000,
-    "median_price_per_ping": 275516,
-    "average_monthly_rent": 13618,
+    "median_total_price": 9375000,
+    "median_price_per_ping": 285747,
+    "average_monthly_rent": 12883,
     "annual_disposable_income": 1281683,
     "income_year": "2025",
-    "price_income_ratio": 6.66
+    "price_income_ratio": 7.31
   },
   {
     "city": "桃園市",
     "district": "龜山區",
     "median_total_price": 13700000,
-    "median_price_per_ping": 419975,
-    "average_monthly_rent": 18986,
+    "median_price_per_ping": 418400,
+    "average_monthly_rent": 19347,
     "annual_disposable_income": 1281683,
     "income_year": "2025",
     "price_income_ratio": 10.69
   },
   {
     "city": "花蓮縣",
-    "district": "光復鄉",
-    "median_total_price": 4500000,
-    "median_price_per_ping": 75474,
-    "average_monthly_rent": null,
-    "annual_disposable_income": 900801,
-    "income_year": "2025",
-    "price_income_ratio": 5.0
-  },
-  {
-    "city": "花蓮縣",
     "district": "吉安鄉",
-    "median_total_price": 12300000,
-    "median_price_per_ping": 253726,
-    "average_monthly_rent": 15723,
+    "median_total_price": 6600000,
+    "median_price_per_ping": 226555,
+    "average_monthly_rent": 8900,
     "annual_disposable_income": 900801,
     "income_year": "2025",
-    "price_income_ratio": 13.65
-  },
-  {
-    "city": "花蓮縣",
-    "district": "壽豐鄉",
-    "median_total_price": 4000000,
-    "median_price_per_ping": 96803,
-    "average_monthly_rent": null,
-    "annual_disposable_income": 900801,
-    "income_year": "2025",
-    "price_income_ratio": 4.44
+    "price_income_ratio": 7.33
   },
   {
     "city": "花蓮縣",
     "district": "新城鄉",
-    "median_total_price": 4000000,
-    "median_price_per_ping": 179253,
-    "average_monthly_rent": 13600,
+    "median_total_price": 4230000,
+    "median_price_per_ping": 142426,
+    "average_monthly_rent": 15750,
     "annual_disposable_income": 900801,
     "income_year": "2025",
-    "price_income_ratio": 4.44
+    "price_income_ratio": 4.7
   },
   {
     "city": "花蓮縣",
     "district": "玉里鎮",
-    "median_total_price": 3600000,
-    "median_price_per_ping": 75455,
+    "median_total_price": 7500000,
+    "median_price_per_ping": 108813,
     "average_monthly_rent": null,
     "annual_disposable_income": 900801,
     "income_year": "2025",
-    "price_income_ratio": 4.0
+    "price_income_ratio": 8.33
   },
   {
     "city": "花蓮縣",
     "district": "瑞穗鄉",
-    "median_total_price": 9800000,
-    "median_price_per_ping": 191686,
-    "average_monthly_rent": null,
+    "median_total_price": 600000,
+    "median_price_per_ping": 23669,
+    "average_monthly_rent": 12500,
     "annual_disposable_income": 900801,
     "income_year": "2025",
-    "price_income_ratio": 10.88
+    "price_income_ratio": 0.67
   },
   {
     "city": "花蓮縣",
     "district": "花蓮市",
-    "median_total_price": 9080000,
-    "median_price_per_ping": 233922,
-    "average_monthly_rent": 12593,
+    "median_total_price": 6000000,
+    "median_price_per_ping": 290962,
+    "average_monthly_rent": 11342,
     "annual_disposable_income": 900801,
+    "income_year": "2025",
+    "price_income_ratio": 6.66
+  },
+  {
+    "city": "苗栗縣",
+    "district": "公館鄉",
+    "median_total_price": 7700000,
+    "median_price_per_ping": 206380,
+    "average_monthly_rent": null,
+    "annual_disposable_income": 1165539,
+    "income_year": "2025",
+    "price_income_ratio": 6.61
+  },
+  {
+    "city": "苗栗縣",
+    "district": "卓蘭鎮",
+    "median_total_price": 14680000,
+    "median_price_per_ping": 227484,
+    "average_monthly_rent": null,
+    "annual_disposable_income": 1165539,
+    "income_year": "2025",
+    "price_income_ratio": 12.6
+  },
+  {
+    "city": "苗栗縣",
+    "district": "後龍鎮",
+    "median_total_price": 8400000,
+    "median_price_per_ping": 299736,
+    "average_monthly_rent": null,
+    "annual_disposable_income": 1165539,
+    "income_year": "2025",
+    "price_income_ratio": 7.21
+  },
+  {
+    "city": "苗栗縣",
+    "district": "獅潭鄉",
+    "median_total_price": 11750000,
+    "median_price_per_ping": 277208,
+    "average_monthly_rent": null,
+    "annual_disposable_income": 1165539,
     "income_year": "2025",
     "price_income_ratio": 10.08
   },
   {
     "city": "苗栗縣",
-    "district": "三灣鄉",
-    "median_total_price": 32460150,
-    "median_price_per_ping": 115904,
-    "average_monthly_rent": null,
-    "annual_disposable_income": 1165539,
-    "income_year": "2025",
-    "price_income_ratio": 27.85
-  },
-  {
-    "city": "苗栗縣",
-    "district": "三義鄉",
-    "median_total_price": 4860000,
-    "median_price_per_ping": 298850,
-    "average_monthly_rent": null,
-    "annual_disposable_income": 1165539,
-    "income_year": "2025",
-    "price_income_ratio": 4.17
-  },
-  {
-    "city": "苗栗縣",
-    "district": "公館鄉",
-    "median_total_price": 8663550,
-    "median_price_per_ping": 263940,
-    "average_monthly_rent": null,
-    "annual_disposable_income": 1165539,
-    "income_year": "2025",
-    "price_income_ratio": 7.43
-  },
-  {
-    "city": "苗栗縣",
-    "district": "後龍鎮",
-    "median_total_price": 8800000,
-    "median_price_per_ping": 283069,
-    "average_monthly_rent": 9000,
-    "annual_disposable_income": 1165539,
-    "income_year": "2025",
-    "price_income_ratio": 7.55
-  },
-  {
-    "city": "苗栗縣",
-    "district": "獅潭鄉",
-    "median_total_price": 600000,
-    "median_price_per_ping": 11686,
-    "average_monthly_rent": null,
-    "annual_disposable_income": 1165539,
-    "income_year": "2025",
-    "price_income_ratio": 0.51
-  },
-  {
-    "city": "苗栗縣",
     "district": "竹南鎮",
-    "median_total_price": 15200000,
-    "median_price_per_ping": 300069,
-    "average_monthly_rent": 22143,
+    "median_total_price": 13200000,
+    "median_price_per_ping": 308929,
+    "average_monthly_rent": 13990,
     "annual_disposable_income": 1165539,
     "income_year": "2025",
-    "price_income_ratio": 13.04
+    "price_income_ratio": 11.33
   },
   {
     "city": "苗栗縣",
     "district": "苑裡鎮",
-    "median_total_price": 6500000,
-    "median_price_per_ping": 209084,
-    "average_monthly_rent": 10000,
+    "median_total_price": 11540000,
+    "median_price_per_ping": 212711,
+    "average_monthly_rent": 13300,
     "annual_disposable_income": 1165539,
     "income_year": "2025",
-    "price_income_ratio": 5.58
+    "price_income_ratio": 9.9
   },
   {
     "city": "苗栗縣",
     "district": "苗栗市",
-    "median_total_price": 9950000,
-    "median_price_per_ping": 217795,
-    "average_monthly_rent": 11500,
+    "median_total_price": 9600000,
+    "median_price_per_ping": 204126,
+    "average_monthly_rent": 19152,
     "annual_disposable_income": 1165539,
     "income_year": "2025",
-    "price_income_ratio": 8.54
+    "price_income_ratio": 8.24
   },
   {
     "city": "苗栗縣",
-    "district": "通霄鎮",
-    "median_total_price": 1400000,
-    "median_price_per_ping": 73230,
+    "district": "西湖鄉",
+    "median_total_price": 7980000,
+    "median_price_per_ping": 151960,
     "average_monthly_rent": null,
     "annual_disposable_income": 1165539,
     "income_year": "2025",
-    "price_income_ratio": 1.2
+    "price_income_ratio": 6.85
   },
   {
     "city": "苗栗縣",
     "district": "造橋鄉",
-    "median_total_price": 8500000,
-    "median_price_per_ping": 234655,
-    "average_monthly_rent": 3600,
+    "median_total_price": 5700000,
+    "median_price_per_ping": 112058,
+    "average_monthly_rent": null,
     "annual_disposable_income": 1165539,
     "income_year": "2025",
-    "price_income_ratio": 7.29
+    "price_income_ratio": 4.89
   },
   {
     "city": "苗栗縣",
     "district": "銅鑼鄉",
-    "median_total_price": 2800000,
-    "median_price_per_ping": 83253,
-    "average_monthly_rent": null,
+    "median_total_price": 4650000,
+    "median_price_per_ping": 274744,
+    "average_monthly_rent": 8000,
     "annual_disposable_income": 1165539,
     "income_year": "2025",
-    "price_income_ratio": 2.4
+    "price_income_ratio": 3.99
   },
   {
     "city": "苗栗縣",
     "district": "頭份市",
-    "median_total_price": 7600000,
-    "median_price_per_ping": 338721,
-    "average_monthly_rent": 16825,
+    "median_total_price": 9850000,
+    "median_price_per_ping": 243149,
+    "average_monthly_rent": 12300,
     "annual_disposable_income": 1165539,
     "income_year": "2025",
-    "price_income_ratio": 6.52
-  },
-  {
-    "city": "雲林縣",
-    "district": "二崙鄉",
-    "median_total_price": 7200000,
-    "median_price_per_ping": 153491,
-    "average_monthly_rent": null,
-    "annual_disposable_income": 935705,
-    "income_year": "2025",
-    "price_income_ratio": 7.69
+    "price_income_ratio": 8.45
   },
   {
     "city": "雲林縣",
     "district": "北港鎮",
-    "median_total_price": 16300000,
-    "median_price_per_ping": 230539,
+    "median_total_price": 7250000,
+    "median_price_per_ping": 175686,
     "average_monthly_rent": null,
     "annual_disposable_income": 935705,
     "income_year": "2025",
-    "price_income_ratio": 17.42
+    "price_income_ratio": 7.75
   },
   {
     "city": "雲林縣",
     "district": "古坑鄉",
-    "median_total_price": 12500000,
-    "median_price_per_ping": 206727,
+    "median_total_price": 7380000,
+    "median_price_per_ping": 182704,
     "average_monthly_rent": null,
     "annual_disposable_income": 935705,
     "income_year": "2025",
-    "price_income_ratio": 13.36
+    "price_income_ratio": 7.89
   },
   {
     "city": "雲林縣",
-    "district": "四湖鄉",
-    "median_total_price": 2987500,
-    "median_price_per_ping": 105126,
+    "district": "台西鄉",
+    "median_total_price": 5800000,
+    "median_price_per_ping": 126826,
     "average_monthly_rent": null,
     "annual_disposable_income": 935705,
     "income_year": "2025",
-    "price_income_ratio": 3.19
+    "price_income_ratio": 6.2
   },
   {
     "city": "雲林縣",
     "district": "土庫鎮",
-    "median_total_price": 12940000,
-    "median_price_per_ping": 204540,
+    "median_total_price": 8000000,
+    "median_price_per_ping": 212608,
     "average_monthly_rent": null,
     "annual_disposable_income": 935705,
     "income_year": "2025",
-    "price_income_ratio": 13.83
-  },
-  {
-    "city": "雲林縣",
-    "district": "崙背鄉",
-    "median_total_price": 4360000,
-    "median_price_per_ping": 59531,
-    "average_monthly_rent": null,
-    "annual_disposable_income": 935705,
-    "income_year": "2025",
-    "price_income_ratio": 4.66
+    "price_income_ratio": 8.55
   },
   {
     "city": "雲林縣",
     "district": "斗六市",
-    "median_total_price": 9725000,
-    "median_price_per_ping": 262648,
-    "average_monthly_rent": 13836,
+    "median_total_price": 8845000,
+    "median_price_per_ping": 204539,
+    "average_monthly_rent": 12833,
     "annual_disposable_income": 935705,
     "income_year": "2025",
-    "price_income_ratio": 10.39
+    "price_income_ratio": 9.45
   },
   {
     "city": "雲林縣",
     "district": "斗南鎮",
-    "median_total_price": 10020000,
-    "median_price_per_ping": 207344,
-    "average_monthly_rent": 12000,
+    "median_total_price": 7000000,
+    "median_price_per_ping": 239150,
+    "average_monthly_rent": 8800,
     "annual_disposable_income": 935705,
     "income_year": "2025",
-    "price_income_ratio": 10.71
+    "price_income_ratio": 7.48
   },
   {
     "city": "雲林縣",
-    "district": "東勢鄉",
-    "median_total_price": 1200000,
-    "median_price_per_ping": 16056,
+    "district": "水林鄉",
+    "median_total_price": 14500000,
+    "median_price_per_ping": 281121,
     "average_monthly_rent": null,
     "annual_disposable_income": 935705,
     "income_year": "2025",
-    "price_income_ratio": 1.28
-  },
-  {
-    "city": "雲林縣",
-    "district": "林內鄉",
-    "median_total_price": 10000000,
-    "median_price_per_ping": 680202,
-    "average_monthly_rent": null,
-    "annual_disposable_income": 935705,
-    "income_year": "2025",
-    "price_income_ratio": 10.69
+    "price_income_ratio": 15.5
   },
   {
     "city": "雲林縣",
     "district": "莿桐鄉",
-    "median_total_price": 8050000,
-    "median_price_per_ping": 199111,
+    "median_total_price": 15940000,
+    "median_price_per_ping": 254803,
     "average_monthly_rent": null,
     "annual_disposable_income": 935705,
     "income_year": "2025",
-    "price_income_ratio": 8.6
+    "price_income_ratio": 17.04
   },
   {
     "city": "雲林縣",
     "district": "虎尾鎮",
-    "median_total_price": 7800000,
-    "median_price_per_ping": 215122,
+    "median_total_price": 9420000,
+    "median_price_per_ping": 267878,
     "average_monthly_rent": 4200,
     "annual_disposable_income": 935705,
     "income_year": "2025",
-    "price_income_ratio": 8.34
+    "price_income_ratio": 10.07
   },
   {
     "city": "雲林縣",
     "district": "西螺鎮",
-    "median_total_price": 4640000,
-    "median_price_per_ping": 177127,
+    "median_total_price": 12440000,
+    "median_price_per_ping": 238570,
     "average_monthly_rent": null,
     "annual_disposable_income": 935705,
     "income_year": "2025",
-    "price_income_ratio": 4.96
+    "price_income_ratio": 13.29
   },
   {
     "city": "高雄市",
     "district": "三民區",
-    "median_total_price": 17200000,
-    "median_price_per_ping": 364555,
-    "average_monthly_rent": 16473,
+    "median_total_price": 12190000,
+    "median_price_per_ping": 342502,
+    "average_monthly_rent": 17072,
     "annual_disposable_income": 1206020,
     "income_year": "2025",
-    "price_income_ratio": 14.26
+    "price_income_ratio": 10.11
   },
   {
     "city": "高雄市",
     "district": "仁武區",
-    "median_total_price": 14300000,
-    "median_price_per_ping": 311112,
-    "average_monthly_rent": 20773,
+    "median_total_price": 11850000,
+    "median_price_per_ping": 306901,
+    "average_monthly_rent": 21306,
     "annual_disposable_income": 1206020,
     "income_year": "2025",
-    "price_income_ratio": 11.86
+    "price_income_ratio": 9.83
   },
   {
     "city": "高雄市",
     "district": "前金區",
-    "median_total_price": 7680000,
-    "median_price_per_ping": 317435,
-    "average_monthly_rent": 18388,
+    "median_total_price": 9850000,
+    "median_price_per_ping": 324003,
+    "average_monthly_rent": 18872,
     "annual_disposable_income": 1206020,
     "income_year": "2025",
-    "price_income_ratio": 6.37
+    "price_income_ratio": 8.17
   },
   {
     "city": "高雄市",
     "district": "前鎮區",
-    "median_total_price": 10100000,
-    "median_price_per_ping": 325742,
-    "average_monthly_rent": 16423,
+    "median_total_price": 14925000,
+    "median_price_per_ping": 388631,
+    "average_monthly_rent": 19833,
     "annual_disposable_income": 1206020,
     "income_year": "2025",
-    "price_income_ratio": 8.37
+    "price_income_ratio": 12.38
   },
   {
     "city": "高雄市",
     "district": "大寮區",
-    "median_total_price": 8100000,
-    "median_price_per_ping": 268116,
-    "average_monthly_rent": 13493,
+    "median_total_price": 8265000,
+    "median_price_per_ping": 277028,
+    "average_monthly_rent": 14288,
     "annual_disposable_income": 1206020,
     "income_year": "2025",
-    "price_income_ratio": 6.72
+    "price_income_ratio": 6.85
   },
   {
     "city": "高雄市",
     "district": "大樹區",
-    "median_total_price": 6500000,
-    "median_price_per_ping": 235223,
-    "average_monthly_rent": 12600,
+    "median_total_price": 6820000,
+    "median_price_per_ping": 257825,
+    "average_monthly_rent": null,
     "annual_disposable_income": 1206020,
     "income_year": "2025",
-    "price_income_ratio": 5.39
+    "price_income_ratio": 5.65
   },
   {
     "city": "高雄市",
     "district": "大社區",
-    "median_total_price": 7565000,
-    "median_price_per_ping": 254038,
-    "average_monthly_rent": 16215,
+    "median_total_price": 7900000,
+    "median_price_per_ping": 267132,
+    "average_monthly_rent": 15100,
     "annual_disposable_income": 1206020,
     "income_year": "2025",
-    "price_income_ratio": 6.27
+    "price_income_ratio": 6.55
   },
   {
     "city": "高雄市",
     "district": "小港區",
     "median_total_price": 8500000,
-    "median_price_per_ping": 246754,
-    "average_monthly_rent": 15163,
+    "median_price_per_ping": 241018,
+    "average_monthly_rent": 12036,
     "annual_disposable_income": 1206020,
     "income_year": "2025",
     "price_income_ratio": 7.05
@@ -2372,201 +2302,221 @@
   {
     "city": "高雄市",
     "district": "岡山區",
-    "median_total_price": 10275000,
-    "median_price_per_ping": 199498,
-    "average_monthly_rent": 19453,
+    "median_total_price": 13800000,
+    "median_price_per_ping": 307798,
+    "average_monthly_rent": 18665,
     "annual_disposable_income": 1206020,
     "income_year": "2025",
-    "price_income_ratio": 8.52
+    "price_income_ratio": 11.44
   },
   {
     "city": "高雄市",
     "district": "左營區",
-    "median_total_price": 12400000,
-    "median_price_per_ping": 371015,
-    "average_monthly_rent": 20336,
+    "median_total_price": 12060000,
+    "median_price_per_ping": 321388,
+    "average_monthly_rent": 19792,
     "annual_disposable_income": 1206020,
     "income_year": "2025",
-    "price_income_ratio": 10.28
+    "price_income_ratio": 10.0
   },
   {
     "city": "高雄市",
     "district": "彌陀區",
-    "median_total_price": 13880000,
-    "median_price_per_ping": 280552,
+    "median_total_price": 15680000,
+    "median_price_per_ping": 312502,
     "average_monthly_rent": null,
     "annual_disposable_income": 1206020,
     "income_year": "2025",
-    "price_income_ratio": 11.51
+    "price_income_ratio": 13.0
   },
   {
     "city": "高雄市",
     "district": "新興區",
-    "median_total_price": 16050000,
-    "median_price_per_ping": 386747,
-    "average_monthly_rent": 17448,
+    "median_total_price": 12600000,
+    "median_price_per_ping": 332053,
+    "average_monthly_rent": 15971,
     "annual_disposable_income": 1206020,
     "income_year": "2025",
-    "price_income_ratio": 13.31
+    "price_income_ratio": 10.45
   },
   {
     "city": "高雄市",
     "district": "旗山區",
-    "median_total_price": 3500000,
-    "median_price_per_ping": 114555,
-    "average_monthly_rent": 6700,
+    "median_total_price": 5125000,
+    "median_price_per_ping": 95783,
+    "average_monthly_rent": 9000,
     "annual_disposable_income": 1206020,
     "income_year": "2025",
-    "price_income_ratio": 2.9
+    "price_income_ratio": 4.25
   },
   {
     "city": "高雄市",
     "district": "旗津區",
-    "median_total_price": 3790000,
-    "median_price_per_ping": 192101,
-    "average_monthly_rent": null,
+    "median_total_price": 5600000,
+    "median_price_per_ping": 152502,
+    "average_monthly_rent": 7500,
     "annual_disposable_income": 1206020,
     "income_year": "2025",
-    "price_income_ratio": 3.14
+    "price_income_ratio": 4.64
   },
   {
     "city": "高雄市",
     "district": "林園區",
-    "median_total_price": 8490000,
-    "median_price_per_ping": 226612,
-    "average_monthly_rent": 13745,
+    "median_total_price": 6100000,
+    "median_price_per_ping": 167977,
+    "average_monthly_rent": 12344,
     "annual_disposable_income": 1206020,
     "income_year": "2025",
-    "price_income_ratio": 7.04
+    "price_income_ratio": 5.06
   },
   {
     "city": "高雄市",
     "district": "梓官區",
-    "median_total_price": 13800000,
-    "median_price_per_ping": 228836,
-    "average_monthly_rent": 15000,
+    "median_total_price": 8350000,
+    "median_price_per_ping": 257630,
+    "average_monthly_rent": 14000,
     "annual_disposable_income": 1206020,
     "income_year": "2025",
-    "price_income_ratio": 11.44
+    "price_income_ratio": 6.92
   },
   {
     "city": "高雄市",
     "district": "楠梓區",
-    "median_total_price": 10630000,
-    "median_price_per_ping": 308552,
-    "average_monthly_rent": 15157,
+    "median_total_price": 10415000,
+    "median_price_per_ping": 300182,
+    "average_monthly_rent": 17368,
     "annual_disposable_income": 1206020,
     "income_year": "2025",
-    "price_income_ratio": 8.81
+    "price_income_ratio": 8.64
   },
   {
     "city": "高雄市",
     "district": "橋頭區",
-    "median_total_price": 7120000,
-    "median_price_per_ping": 151726,
-    "average_monthly_rent": 19804,
+    "median_total_price": 12730000,
+    "median_price_per_ping": 323405,
+    "average_monthly_rent": 19770,
     "annual_disposable_income": 1206020,
     "income_year": "2025",
-    "price_income_ratio": 5.9
+    "price_income_ratio": 10.56
+  },
+  {
+    "city": "高雄市",
+    "district": "永安區",
+    "median_total_price": 7500000,
+    "median_price_per_ping": 173501,
+    "average_monthly_rent": null,
+    "annual_disposable_income": 1206020,
+    "income_year": "2025",
+    "price_income_ratio": 6.22
   },
   {
     "city": "高雄市",
     "district": "湖內區",
-    "median_total_price": 8120000,
-    "median_price_per_ping": 221203,
-    "average_monthly_rent": 10400,
+    "median_total_price": 7175000,
+    "median_price_per_ping": 226598,
+    "average_monthly_rent": 6678,
     "annual_disposable_income": 1206020,
     "income_year": "2025",
-    "price_income_ratio": 6.73
+    "price_income_ratio": 5.95
   },
   {
     "city": "高雄市",
     "district": "燕巢區",
-    "median_total_price": 6620000,
-    "median_price_per_ping": 320979,
-    "average_monthly_rent": 11673,
+    "median_total_price": 4500000,
+    "median_price_per_ping": 145858,
+    "average_monthly_rent": 5886,
     "annual_disposable_income": 1206020,
     "income_year": "2025",
-    "price_income_ratio": 5.49
+    "price_income_ratio": 3.73
   },
   {
     "city": "高雄市",
     "district": "美濃區",
-    "median_total_price": 10000000,
-    "median_price_per_ping": 147342,
+    "median_total_price": 9500000,
+    "median_price_per_ping": 180013,
     "average_monthly_rent": null,
     "annual_disposable_income": 1206020,
     "income_year": "2025",
-    "price_income_ratio": 8.29
+    "price_income_ratio": 7.88
   },
   {
     "city": "高雄市",
     "district": "苓雅區",
-    "median_total_price": 11050000,
-    "median_price_per_ping": 359790,
-    "average_monthly_rent": 17569,
+    "median_total_price": 14980000,
+    "median_price_per_ping": 382311,
+    "average_monthly_rent": 16490,
     "annual_disposable_income": 1206020,
     "income_year": "2025",
-    "price_income_ratio": 9.16
+    "price_income_ratio": 12.42
   },
   {
     "city": "高雄市",
     "district": "茄萣區",
-    "median_total_price": 11400000,
-    "median_price_per_ping": 220132,
-    "average_monthly_rent": null,
+    "median_total_price": 5380000,
+    "median_price_per_ping": 86192,
+    "average_monthly_rent": 10625,
     "annual_disposable_income": 1206020,
     "income_year": "2025",
-    "price_income_ratio": 9.45
+    "price_income_ratio": 4.46
   },
   {
     "city": "高雄市",
     "district": "路竹區",
-    "median_total_price": 8570000,
-    "median_price_per_ping": 259276,
-    "average_monthly_rent": 14500,
+    "median_total_price": 6165000,
+    "median_price_per_ping": 185810,
+    "average_monthly_rent": 13700,
     "annual_disposable_income": 1206020,
     "income_year": "2025",
-    "price_income_ratio": 7.11
+    "price_income_ratio": 5.11
+  },
+  {
+    "city": "高雄市",
+    "district": "阿蓮區",
+    "median_total_price": 5975000,
+    "median_price_per_ping": 237807,
+    "average_monthly_rent": null,
+    "annual_disposable_income": 1206020,
+    "income_year": "2025",
+    "price_income_ratio": 4.95
   },
   {
     "city": "高雄市",
     "district": "鳥松區",
-    "median_total_price": 6360000,
-    "median_price_per_ping": 130417,
-    "average_monthly_rent": 14357,
+    "median_total_price": 10380000,
+    "median_price_per_ping": 323041,
+    "average_monthly_rent": 13812,
     "annual_disposable_income": 1206020,
     "income_year": "2025",
-    "price_income_ratio": 5.27
+    "price_income_ratio": 8.61
   },
   {
     "city": "高雄市",
     "district": "鳳山區",
-    "median_total_price": 9900000,
-    "median_price_per_ping": 322774,
-    "average_monthly_rent": 15430,
+    "median_total_price": 9350000,
+    "median_price_per_ping": 291269,
+    "average_monthly_rent": 17639,
     "annual_disposable_income": 1206020,
     "income_year": "2025",
-    "price_income_ratio": 8.21
+    "price_income_ratio": 7.75
   },
   {
     "city": "高雄市",
     "district": "鹽埕區",
-    "median_total_price": 4650000,
-    "median_price_per_ping": 163383,
-    "average_monthly_rent": 12638,
+    "median_total_price": 3506000,
+    "median_price_per_ping": 169729,
+    "average_monthly_rent": 10306,
     "annual_disposable_income": 1206020,
     "income_year": "2025",
-    "price_income_ratio": 3.86
+    "price_income_ratio": 2.91
   },
   {
     "city": "高雄市",
     "district": "鼓山區",
-    "median_total_price": 13800000,
-    "median_price_per_ping": 332380,
-    "average_monthly_rent": 20488,
+    "median_total_price": 14465000,
+    "median_price_per_ping": 421617,
+    "average_monthly_rent": 19459,
     "annual_disposable_income": 1206020,
     "income_year": "2025",
-    "price_income_ratio": 11.44
+    "price_income_ratio": 11.99
   }
 ]
